@@ -6,7 +6,7 @@
 
 [![F40 驶入 Karussell 的混凝土斜坡弯](output/Views/Track/03-Banking.png)](output/F40_Nordschleife.mp4)
 
-[下载正片 · 229 MB](output/F40_Nordschleife.mp4) · [13 个镜头总览](output/Checks/CameraRoll.jpg) · [车漆和路面材质对照](output/Checks/Materials.jpg) · [素材与署名](SOURCES.md)
+[下载正片 · 229 MB](output/F40_Nordschleife.mp4) · [13 个镜头总览](output/Checks/CameraRoll.jpg) · [车漆和路面材质对照](output/Checks/Materials.jpg) · [素材与署名](SOURCES.zh-CN.md)
 
 **1920 × 1080 · 30 fps · 900 帧 · 48 kHz 立体声**
 
@@ -97,4 +97,4 @@ python3 build/finish.py "$OUT" output/rebuilt.mov
 
 ## 素材与使用
 
-地形、Poly Haven 素材、摄影和音频的来源及署名要求见 [SOURCES.md](SOURCES.md)。公开发行前仍需独立核实 F40 录音的原始授权。`output/Checks/Study/` 中的实车照片仅供比对，再分发前请确认许可。
+地形、Poly Haven 素材、摄影和音频的来源及署名要求见 [SOURCES.md](SOURCES.zh-CN.md)。公开发行前仍需独立核实 F40 录音的原始授权。`output/Checks/Study/` 中的实车照片仅供比对，再分发前请确认许可。
