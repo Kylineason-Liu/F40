@@ -1,0 +1,12 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.311  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/F40_Rosso_Corsa.blend"
+00:23.286  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0000.png'
+00:37.965  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0001.png'
+00:51.898  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0002.png'
+01:05.471  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0003.png'
+01:19.828  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0004.png'
+02:02.690  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0005.png'
+02:42.443  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/light-film/L0006.png'

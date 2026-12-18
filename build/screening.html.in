@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>F40 — Nordschleife</title>
+<style>
+:root{--bg:#0f1011;--fg:#f5f4ee;--muted:#a0a4a6;--line:#303236;--paper:#181a1d;--key:#f64630;--mono:'SF Mono',ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:var(--bg);font:14px/1.45 -apple-system,BlinkMacSystemFont,'PingFang SC','Segoe UI',sans-serif}
+h1,h2,p,figure{margin:0}
+a,button{color:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button,select{font:inherit;line-height:inherit;background:none;color:inherit;border:0;padding:0}
+button:hover,a:hover,select:hover{color:#ff6e54}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #e87a65;outline-offset:4px}
+button,select,a{touch-action:manipulation}
+button:disabled{cursor:default;opacity:.52}
+main{margin:auto;width:calc(100% - 72px);max-width:clamp(1080px,calc(167vh + 22px),1740px)}
+header,nav,footer,.now,.controls,.tag,.logotype,.heading,.gauge-row,.details,.indices,.indices>div{display:flex;align-items:center}
+header{min-height:82px;gap:22px}
+nav{margin-left:auto;gap:23px;font-size:13px}
+nav a,footer a{white-space:nowrap;color:#caccce}
+.logotype{gap:19px}
+h1{font-family:'Avenir Next Condensed','Arial Narrow',Impact,Helvetica,sans-serif;font-size:39px;letter-spacing:-.065em;line-height:1;font-style:italic;font-weight:900}
+.tag{gap:6px}
+.stripe{width:28px;height:25px;transform:skew(-19deg);background:repeating-linear-gradient(90deg,var(--key) 0 5px,transparent 5px 8px);margin-left:6px}
+.brand{border-left:1px solid #4d4d4e;padding-left:19px;line-height:1.4}
+.brand strong{letter-spacing:.16em;font-size:15px;font-weight:690}
+.micro,.muted,.time,.numbers,.rate,#shotnum,.num,.ref,.camera{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:0}
+.micro{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.085em}
+#toggle{border:1px solid #494a4e;border-radius:4px;display:flex;gap:10px;align-items:center;padding:8px 13px}
+#toggle[aria-pressed=true]::before{background:var(--key)}
+#toggle::before{content:"";height:6px;width:6px;border-radius:6px;background:#8b8e90}
+#screen{display:grid;grid-template-columns:minmax(0,1fr) clamp(257px,19.8vw,319px);gap:25px;align-items:stretch}
+#screen.wide{display:block}
+#screen.wide #monitor{display:none}
+#screen.wide .left{max-width:max(760px,calc(162vh - 146px));margin:auto}
+.left{min-width:0}
+.stage{position:relative;display:block;line-height:0;aspect-ratio:16/9;overflow:hidden;background:#070708}
+video{display:block;cursor:pointer;width:100%;height:100%;object-fit:contain;background:#070708}
+#playBig{position:absolute;inset:0;background:linear-gradient(to top,#0808083c,transparent 26%);display:grid;place-content:center;width:100%;height:100%;padding:0}
+#coverNote{position:absolute;bottom:20px;left:24px;font:12px var(--mono);letter-spacing:.13em;text-shadow:0 2px 8px black;color:#fff}
+#playBig svg{width:66px;height:66px;display:block;background:#1313159c;backdrop-filter:blur(5px);border-radius:50%;border:1px solid #ffffff8a;transition:transform .2s}
+#playBig:hover svg{transform:scale(1.08);color:white;background:#c23324de;border-color:#f85946}
+[hidden]{display:none!important}
+#unavailable{position:absolute;inset:0;display:grid;place-items:center;background:#0009;line-height:1.55;text-align:center}
+.bar{position:relative;height:24px;display:flex;align-items:center}
+.bar::before{content:"";width:100%;height:4px;background:#3b3e40}
+#fill{position:absolute;height:4px;width:0;left:0;background:var(--key);pointer-events:none}
+#breaks{position:absolute;inset:0;pointer-events:none}
+#breaks i{position:absolute;width:2px;top:10px;height:4px;background:var(--bg)}
+#scrub{position:absolute;width:100%;height:22px;margin:0;appearance:none;-webkit-appearance:none;border:0;background:transparent;cursor:pointer}
+#scrub::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:11px;height:11px;border-radius:50%;background:#f6f4ef}
+#scrub::-moz-range-thumb{width:11px;height:11px;border:0;border-radius:50%;background:#f6f4ef}
+.controls{height:38px;gap:12px}
+.controls button{min-height:30px;display:grid;place-content:center;min-width:25px}
+.controls svg{width:20px;height:20px}
+.controls #toggleplay{margin-right:5px}
+.controls #toggleplay svg{width:23px;height:23px}
+.time{font-size:13px;font-weight:500}
+#total{color:var(--muted)}
+.rate{background:var(--bg);cursor:pointer;font-size:13px;height:30px;max-width:62px}
+#counter{color:#aeb2b4;margin-left:5px;padding:0 0 0 15px;border-left:1px solid var(--line);font-size:12px}
+.flex{flex:1}
+.now{align-items:baseline;gap:12px;overflow:hidden}
+.now span{white-space:nowrap}
+#shotnum{color:#ff624b;font-size:13px}
+#shotname{font-size:14px;letter-spacing:.025em}
+#monitor{display:flex;flex-direction:column;border-block:1px solid #545458;justify-content:space-evenly;min-width:0}
+#monitor section{padding:clamp(11px,1.5vh,26px) 3px}
+#monitor section+section{border-top:1px solid var(--line)}
+.heading{justify-content:space-between;gap:6px}
+.heading h2{font-size:13px;font-weight:500}
+#sector{font-size:clamp(18px,1.677vw,26px);letter-spacing:-.028em;font-weight:610;line-height:1.3}
+#sectorTag,.lane,.kdata{color:var(--muted);font-size:12px}
+#map{display:block;width:100%;height:clamp(96px,14.9vh,165px);margin-top:7px}
+.numbers{font-size:14px;white-space:nowrap}
+.gauge-row{align-items:baseline;gap:10px}
+#speed{font-family:'Avenir Next Condensed','Helvetica Neue',sans-serif;font-style:italic;font-weight:650;font-size:clamp(39px,3.8vw,66px);letter-spacing:-.049em;margin-left:-2px;line-height:1.2;display:inline-block;min-width:1.1em}
+#gbox{min-width:44px;color:#fff;text-align:right;display:inline-flex;gap:9px;align-items:baseline}
+#gear{font:27px/1 var(--mono)}
+.tach{height:6px;background:#33363a;margin:11px 0 9px;position:relative}
+#rpmbar{position:absolute;inset:0 auto 0 0;background:#e2e1da}
+.tach::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to right,transparent 0 calc(5% - 2px),var(--bg) calc(5% - 2px) 5%)}
+.tach::before{content:"";position:absolute;right:0;height:6px;width:20%;background:#912217}
+.indices{margin:8px 0 0;gap:16px;justify-content:space-between}
+.indices>div{flex-direction:column;gap:2px;align-items:center}
+#axle{display:block;width:100%;height:clamp(50px,8.5vh,98px);margin:7px 0 5px}
+.details{justify-content:space-between;flex-wrap:wrap;gap:7px}
+.details .numbers{font-size:13px}
+.below{margin-top:27px;padding-top:18px;border-top:1px solid var(--line)}
+#strip{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:7px;margin-top:14px}
+#strip button{min-width:0;text-align:left}
+#strip img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;filter:brightness(.73) saturate(.9);border-bottom:2px solid transparent;padding-bottom:1px}
+#strip button[aria-current=true] img,#strip button:hover img{filter:none;border-color:var(--key)}
+#strip button[aria-current=true]{color:white}
+#strip .caption{display:flex;justify-content:space-between;align-items:baseline;color:#a8a8aa;gap:3px;font:11px/1.45 var(--mono);margin:7px 0}
+#strip button[aria-current=true] .caption{color:#f87159}
+#strip .label{white-space:nowrap;font-size:12px;color:inherit;display:block}
+.kdata,.lane{line-height:1.6}
+.keyset{font-size:12px;color:var(--muted);letter-spacing:.02em}
+kbd{font:11px var(--mono);border:1px solid #43484b;border-radius:3px;padding:3px 6px;color:#cbcccf}
+footer{gap:21px;flex-wrap:wrap;margin:22px 0 26px;border-top:1px solid var(--line);padding-top:17px;font-size:12px}
+footer p{color:var(--muted);font-size:12px}
+@media(max-width:1190px){
+main{width:calc(100% - 44px)}
+#screen{gap:18px;grid-template-columns:minmax(0,1fr) 236px}
+#map{height:93px} #axle{height:49px}
+#monitor section{padding:10px 2px}
+#strip{gap:5px}#strip .caption{font-size:10px}
+footer{gap:15px}
+}
+@media(max-width:970px){
+header{gap:10px;min-height:71px}
+main{width:calc(100% - 32px)}
+nav{gap:12px}
+nav a.minor{display:none}
+#screen{display:block}
+#monitor{border-top:1px solid var(--line);border-bottom:0;display:grid;grid-template-columns:1.08fr 1fr 1.1fr;margin-top:16px;align-items:stretch}
+#monitor section{padding:16px 16px 6px}
+#monitor section+section{border:0;border-left:1px solid var(--line)}
+#monitor section:first-child{padding-left:2px}
+#monitor section:last-child{padding-right:2px}
+#map{height:82px}
+#axle{height:50px}
+#strip{margin-top:8px;display:flex;gap:10px;overflow:auto;scrollbar-width:thin}
+#strip button{flex:0 0 112px}
+.below{margin-top:16px}
+.muted{display:none}
+footer{gap:10px 18px;margin-top:12px}
+footer p{flex-basis:100%}
+}
+@media(max-width:660px){
+main{width:calc(100% - 26px)}
+header{min-height:62px}
+h1{font-size:29px}
+.stripe{transform:skew(-17deg) scale(.81);margin-left:0;width:22px}
+.logotype{gap:10px}
+.brand{padding-left:11px}
+.brand strong{font-size:12px;letter-spacing:.09em}
+.brand .micro{font-size:9px;letter-spacing:.025em}
+#toggle{padding:6px 8px;font-size:12px;gap:6px}
+nav a{display:none}
+.now,#counter,.keyset{display:none}
+#coverNote{bottom:12px;left:13px;font-size:9px}#playBig svg{width:51px;height:51px}
+.controls{gap:6px;height:28px}
+.controls button{min-width:24px}
+.controls #toggleplay{margin-right:0}
+.time{font-size:11px}
+.rate{max-width:54px;font-size:11px}
+#monitor{grid-template-columns:1fr 1fr;gap:0;margin-top:13px}
+#monitor section{padding:13px 9px 6px}
+#monitor section:first-child{display:none}
+#monitor section:nth-child(2){border:0;padding-left:0}
+#monitor section:last-child{padding-right:0}
+.gauge-row{gap:3px}
+#speed{font-size:32px}
+#gear{font-size:19px}
+#gbox{min-width:0;gap:4px}
+#axle{height:45px}
+.numbers{font-size:13px}
+.micro,.kdata,.lane,#sectorTag{font-size:10px}
+.details .numbers{font-size:11px}
+#phone{display:flex!important;justify-content:space-between;font-size:12px;gap:10px;margin-top:14px;align-items:baseline}
+#phone span:first-child{font-weight:570}
+#phone span:last-child{color:#adadae}
+}
+@media(max-width:370px){
+#total,.brand .micro,.tag .stripe{display:none}#monitor{display:flex}#monitor section+section{border:0}#monitor section:last-child{padding-left:0}#axle{height:67px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4.6Q5 2.7 6.7 3.7L20 11.15Q21.4 12 20 12.85L6.7 20.3Q5 21.3 5 19.4Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M5 4v16M19 5 8 12l11 7Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M19 4v16M5 5l11 7-11 7Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2ZM16 8q4 4 0 8m3-11q7 7 0 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+<symbol id="muted" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2ZM16 9l6 6m0-6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3.5 9V4H9m6 0h5.5v5M3.5 15v5H9m6 0h5.5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</defs></svg>
+<main>
+<header>
+<div class="logotype"><div class="tag"><h1>F40</h1><span class="stripe" aria-hidden="true"></span></div>
+<div class="brand"><strong>NORDSCHLEIFE</strong><div class="micro">30 SEC &nbsp; / &nbsp; 1080P &nbsp; / &nbsp; 30 FPS</div></div></div>
+<nav aria-label="影片与模型"><a class="minor" href="F40_Nordschleife.mp4">单独播放 ↗</a><a href="Checks/index.html">车模环视 ↗</a><button type="button" id="toggle" aria-pressed="true">驾驶数据</button></nav>
+</header>
+<div id="screen">
+<div class="left">
+<div class="stage">
+<video id="film" playsinline controls preload="metadata" poster="Views/Track/07-Brunnchen.png" src="F40_Nordschleife.mp4" aria-label="法拉利 F40 在纽伯格林北环的 30 秒动画"></video>
+<button id="playBig" type="button" aria-label="播放影片" hidden><svg viewBox="0 0 60 60"><path fill="currentColor" d="M24 17 44 30 24 43Z"/></svg><span id="coverNote">COVER   /   07   BRÜNNCHEN</span></button>
+<div id="unavailable" hidden><span>请将 F40_Nordschleife.mp4 与本页放在同一个文件夹。<br><a href="F40_Nordschleife.mp4">打开视频文件 ↗</a></span></div>
+</div>
+<div class="bar"><div id="fill"></div><span id="breaks"></span><input type="range" id="scrub" aria-label="逐帧定位" min="1" max="900" step="1" value="1"></div>
+<div class="controls">
+<button id="toggleplay" title="播放或暂停 · 空格" aria-label="播放"><svg><use href="#play"/></svg></button>
+<button id="back" title="上一帧 · ←" aria-label="上一帧"><svg><use href="#prev"/></svg></button>
+<button id="forward" title="下一帧 · →" aria-label="下一帧"><svg><use href="#next"/></svg></button>
+<div class="time"><span id="time">00.00</span><span id="total"> / 30.00</span></div>
+<span class="num" id="counter">001 / 900</span>
+<span class="flex"></span><div class="now"><span id="shotnum">01</span><span id="shotname">左前轮</span></div><span class="flex"></span>
+<select class="rate" id="rate" aria-label="播放速度"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+<button id="volume" title="静音 · M" aria-label="静音"><svg><use href="#sound"/></svg></button>
+<button id="full" title="全屏播放 · F" aria-label="全屏播放"><svg><use href="#expand"/></svg></button>
+</div>
+</div>
+<aside id="monitor" aria-label="与画面同步的动画数据">
+<section>
+<div class="heading"><span id="sectorTag">01 / 04</span><span class="micro" id="lens">41.3 mm</span></div>
+<h2 id="sector">Karussell</h2>
+<svg id="map" viewBox="0 0 240 138" aria-label="本段行驶轨迹">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".73" fill="#363a3e"/></pattern></defs>
+<rect width="240" height="138" fill="url(#grid)"/>
+<path id="road" stroke="#565b60" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<path id="trace" stroke="#f74830" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<circle id="pin" cx="100" cy="100" r="5.3" fill="#f74830" stroke="#f8f5ef" stroke-width="2.3"/>
+</svg>
+</section>
+<section>
+<div class="gauge-row"><span id="speed">93.4</span><span class="kdata">km/h</span><span class="flex"></span><span id="gbox"><span class="kdata">挡位</span><span id="gear">2</span></span></div>
+<div class="tach"><div id="rpmbar"></div></div>
+<div class="details"><span class="numbers"><span id="rpm">5138</span> <span class="micro">rpm</span></span><span class="kdata">侧倾 <span class="numbers" id="bank">−3.1°</span></span></div>
+</section>
+<section>
+<div class="heading"><h2>前轮转角</h2><span class="kdata" id="direction">右转</span></div>
+<svg id="axle" viewBox="0 0 248 82" aria-label="实际前轮偏角及方向盘转角。左转为正">
+<g fill="none" stroke="#575c61" stroke-width="2">
+<path d="M36 42h176m-147 0-16 14v3h150v-3l-16-14" stroke-width="3"/>
+<path d="M36 0v80M212 0v80" stroke-width="1" stroke-dasharray="3 4"/>
+<circle cx="124" cy="41" r="34" fill="#101113" stroke="#333639" stroke-width="4"/></g>
+<defs><g id="tread">
+<rect x="-11.5" y="-26.5" width="23" height="53" rx="5" fill="#27292c" stroke="#ced0cf" stroke-width="1.5"/>
+<path d="M-6-24V24M6-24V24" stroke="#64696c" stroke-width="1.3"/>
+<path d="M0-30V19" stroke="#fa553c" stroke-width="3"/><path d="M-4-30 0-37 4-30Z" fill="#fa553c"/></g></defs>
+<g transform="translate(36 41)"><use href="#tread" id="leftT"/></g>
+<g transform="translate(212 41)"><use href="#tread" id="rightT"/></g>
+<g transform="translate(124 41)"><g id="wheel"><circle r="28" fill="none" stroke="#b3b6b7" stroke-width="4.5"/>
+<path d="M-25-6Q0-2 25-6M0 1v25" fill="none" stroke="#8c9297" stroke-width="5.8"/><circle r="9.2" fill="#202225" stroke="#dbddd9" stroke-width="1.2"/>
+<path d="M-4-28H4" stroke="#fa5337" stroke-width="6"/></g></g>
+</svg>
+<div class="indices"><div><span class="numbers" id="FL"></span><span class="lane">左前轮</span></div><div><span class="numbers" id="SW"></span><span class="lane">方向盘</span></div><div><span class="numbers" id="FR"></span><span class="lane">右前轮</span></div></div>
+</section>
+</aside>
+</div>
+<div id="phone" hidden><span id="phoneName"></span><span id="phoneSector"></span></div>
+<section class="below">
+<div class="heading"><h2>镜头索引 &nbsp;<span class="micro">01 — 13</span></h2>
+<span class="keyset"><kbd>空格</kbd> &nbsp;播放 / 暂停　 <kbd>←</kbd> <kbd>→</kbd> &nbsp;逐帧　 <kbd>F</kbd> &nbsp;全屏</span><a id="still" class="lane" href="Views/Track/01-Speedline.png">本镜头静帧 ↗</a></div>
+<div id="strip" aria-label="选择镜头"></div></section>
+<footer>
+<p>独立制作的三维动画。数据取自动画，左转为正，图示按实际转角绘制。</p><div class="flex"></div>
+<a href="Checks/Steering.jpg">前轮转向 ↗</a><a href="Checks/Cockpit.jpg">换挡 ↗</a><a href="Checks/DrivingPosition.jpg">驾驶员坐姿 ↗</a><a href="Checks/Materials.html">材质放大对照 ↗</a><a href="Checks/LightComparison.jpg">光影对照 ↗</a><a href="Checks/LightMotion.mp4">两版同播 ↗</a><a href="Checks/index.html">实车比对 ↗</a><a href="../SOURCES.md">素材署名 ↗</a>
+</footer></main>
+<script>
+'use strict';
+const {frames,shots,stills}=___DATA___;
+const el=id=>document.getElementById(id);
+const v=el('film'), bar=el('scrub'),row=el('strip'), marks=el('breaks');
+const fmt=(a,c=2)=>String(a).padStart(c,'0');
+const sec=t=>t.toFixed(2).padStart(5,'0');
+const clamp=f=>Math.min(900,Math.max(1,Math.round(f)));
+const degrees=(f,k=2)=> (Math.abs(f)<.5*Math.pow(.1,k)?'':f>0?'+':'−')+Math.abs(f).toFixed(k)+'°';
+const routes=['Karussell','Brünnchen','Pflanzgarten I','Sprunghügel'];
+const spans=routes.map((_,k)=>{
+ const a=frames.findIndex(f=>f[1]===k);
+ const pt=frames.filter(f=>f[1]===k).map(f=>f[8]+','+f[9]);
+ return {a,pt,paths:pt.map((_,i)=>'M'+pt.slice(0,i+1).join('L'))};
+});
+let current=1,section=-1,currentShot=-1,started=false,manual=null,jumping=false;
+let fail=false,allowScroll=false;
+function attr(id,n,s){el(id).setAttribute(n,s)}
+function txt(id,t){el(id).textContent=t}
+function symbol(id,target){el(id).querySelector('use').setAttribute('href','#'+target)}
+function toggleplay(){
+ if(fail)return;
+ if(v.paused||v.ended){
+  if(v.ended||current>=900)jump(1);
+  const ok=v.play();if(ok)ok.catch(()=>controls());
+ }else v.pause();
+}
+function controls(){
+ let on=!v.paused&&!v.ended;
+ symbol('toggleplay',on?'pause':'play');
+ attr('toggleplay','aria-label',on?'暂停':'播放');
+ el('playBig').hidden=started||on||fail;
+}
+function paint(num,force=false){
+ let f=clamp(num);
+ if(!force&&f===current)return;
+ current=f;
+ const [s,k,speed,rpm,gear,fl,fr,steer,x,y,lens,bank]=frames[current-1];
+ bar.value=current;
+ el('fill').style.width=((current-1)/899*100)+'%';
+ txt('time',v.ended&&current===900?'30.00':sec((current-1)/30));
+ txt('counter',fmt(current,3)+' / 900');
+ if(s!==currentShot){
+   currentShot=s;
+   const q=shots[s];
+   txt('shotnum',fmt(s+1));
+   txt('shotname',q.title);
+   txt('phoneName',fmt(s+1)+'  /  '+q.title);
+   txt('phoneSector',routes[k]);
+   attr('still','href',q.src);
+   for(let i=0;i<row.children.length;i++)row.children[i].setAttribute('aria-current',i===s?'true':'false');
+   const b=row.children[s];
+   if(allowScroll&&row.scrollWidth>row.clientWidth+4){
+      const a=row.getBoundingClientRect(), box=b.getBoundingClientRect();
+      if(box.right>a.right||box.left<a.left)row.scrollLeft+=box.left-a.left-row.clientWidth*.36;
+   }
+ }
+ if(k!==section){
+    section=k;txt('sector',routes[k]);txt('sectorTag','赛段  '+fmt(k+1)+'  /  04');
+    attr('road','d',spans[k].paths.at(-1));
+ }
+ const path=spans[k];
+ attr('trace','d',path.paths[current-1-path.a]);attr('pin','cx',x);attr('pin','cy',y);
+ txt('lens',lens.toFixed(1)+' mm');txt('speed',speed.toFixed(1));txt('rpm',rpm);txt('bank',degrees(bank,1));txt('gear',gear);
+ txt('FL',degrees(fl));txt('FR',degrees(fr));txt('SW',degrees(steer,1));
+ txt('direction',Math.abs(fl+fr)<.1?'回正':fl+fr>0?'左转':'右转');
+ attr('leftT','transform','rotate('+(-fl)+')');attr('rightT','transform','rotate('+(-fr)+')');
+ attr('wheel','transform','rotate('+(-steer)+')');
+ el('rpmbar').style.width=Math.min(100,rpm*.01)+'%';
+}
+function jump(num){
+ if(fail)return;
+ const f=clamp(num);started=true;allowScroll=true;
+ manual=f;jumping=true;
+ paint(f,true);controls();
+ const t=(f-.65)/30;
+ if(v.readyState>0)v.currentTime=t;
+ else v.addEventListener('loadedmetadata',()=>{if(manual===f)v.currentTime=t;},{once:true});
+}
+function step(inc){v.pause();jump(current+inc)}
+function sync(t){
+ if(jumping||v.seeking||!started||v.ended||v.paused)return;
+ paint(Math.floor(t*30+.0002)+1);
+}
+function expand(){
+ if(document.fullscreenElement){document.exitFullscreen();return}
+ if(v.requestFullscreen)v.requestFullscreen().catch(()=>{if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()});
+ else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+ else if(v.webkitRequestFullscreen)v.webkitRequestFullscreen();
+}
+function mediaFail(){
+ fail=true;el('unavailable').hidden=false;controls();
+}
+shots.forEach((q,s)=>{
+ const b=document.createElement('button');
+ b.type='button';b.title='第 '+q.first+'–'+q.last+' 帧  ·  '+routes[frames[q.first-1][1]];
+ b.innerHTML='<img src="'+stills[s]+'" alt=""><span class="caption"><span>'+fmt(s+1)+'</span><span>'+sec((q.first-1)/30)+'</span></span><span class="label">'+q.title+'</span>';
+ b.addEventListener('click',()=>jump(q.first));
+ row.appendChild(b);
+ if(s){
+   const m=document.createElement('i');
+   m.style.left=((q.first-1)/899*100)+'%';marks.appendChild(m);
+ }
+});
+let resumed=false;
+bar.addEventListener('pointerdown',()=>{resumed=!v.paused;v.pause()});
+bar.addEventListener('input',()=>jump(+bar.value));
+function release(){if(resumed){resumed=false;v.play().catch(controls)}}
+bar.addEventListener('change',release);
+bar.addEventListener('pointercancel',release);
+bar.addEventListener('keyup',e=>{if(e.key==='Escape')bar.blur()});
+v.controls=false;
+v.addEventListener('play',()=>{started=true;allowScroll=true;controls()});
+v.addEventListener('pause',()=>{if(!jumping&&!v.ended)paint(Math.floor(v.currentTime*30+.0002)+1);controls()});
+v.addEventListener('ended',()=>{paint(900,true);controls()});
+v.addEventListener('volumechange',()=>{symbol('volume',v.muted?'muted':'sound');attr('volume','aria-label',v.muted?'取消静音':'静音')});
+v.addEventListener('seeked',()=>{
+ const frame=Math.floor(v.currentTime*30+.0002)+1;
+ if(manual!==null&&frame!==manual&&v.seeking)return;
+ paint(frame,true);
+ jumping=false;manual=null;
+});
+v.addEventListener('error',mediaFail);
+v.addEventListener('click',toggleplay);
+el('playBig').onclick=toggleplay;el('toggleplay').onclick=toggleplay;
+el('back').onclick=()=>step(-1);el('forward').onclick=()=>step(1);
+el('full').onclick=expand;
+el('volume').onclick=()=>v.muted=!v.muted;
+el('rate').onchange=e=>{v.playbackRate=+e.target.value;e.target.blur()};
+el('toggle').onclick=()=>{
+ const wide=el('screen').classList.toggle('wide');
+ attr('toggle','aria-pressed',wide?'false':'true');
+};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){
+    if(e.target.tagName==='BUTTON'&&e.target.matches(':focus-visible'))return;
+    e.preventDefault();toggleplay();
+ }else if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&e.target!==bar){
+    e.preventDefault();step(e.key==='ArrowLeft'?-1:1);
+ }else if(e.key==='Home'){e.preventDefault();v.pause();jump(1)}
+ else if(e.key.toLowerCase()==='m')v.muted=!v.muted;
+ else if(e.key.toLowerCase()==='f')expand();
+});
+if('requestVideoFrameCallback'in v){
+ function draw(t,meta){sync(meta.mediaTime);v.requestVideoFrameCallback(draw)}
+ v.requestVideoFrameCallback(draw);
+}else{
+ function draw(){sync(v.currentTime);requestAnimationFrame(draw)}
+ requestAnimationFrame(draw);
+}
+paint(1,true);controls();
+if(v.error)mediaFail();
+</script>
+</body>
+</html>

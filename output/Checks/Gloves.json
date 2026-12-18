@@ -1,0 +1,51 @@
+{
+  "scope": "Both gloves sampled against 3D wheel, stitching, hardware, selector and interior assemblies. Samples at 120 Hz during six changes and the five-speed insert. Contact distances use nominal rim and knob radii.",
+  "first_sample_frame": 245.0,
+  "last_sample_frame": 783.0,
+  "samples": 926,
+  "pair_tests": 14816,
+  "overlaps": {},
+  "min_rim_gap_mm": [
+    0.202,
+    0.202
+  ],
+  "min_ball_gap_mm": 0.217,
+  "right_hand_samples": {
+    "352": {
+      "rim_mm": 0.202,
+      "ball_mm": 201.503
+    },
+    "371": {
+      "rim_mm": 1.637,
+      "ball_mm": 214.41
+    },
+    "375": {
+      "rim_mm": 73.301,
+      "ball_mm": 137.804
+    },
+    "380": {
+      "rim_mm": 134.705,
+      "ball_mm": 0.638
+    },
+    "385": {
+      "rim_mm": 135.238,
+      "ball_mm": 0.217
+    },
+    "389": {
+      "rim_mm": 138.392,
+      "ball_mm": 0.217
+    },
+    "393": {
+      "rim_mm": 127.894,
+      "ball_mm": 9.016
+    },
+    "395": {
+      "rim_mm": 101.198,
+      "ball_mm": 82.747
+    },
+    "399": {
+      "rim_mm": 6.799,
+      "ball_mm": 219.294
+    }
+  }
+}

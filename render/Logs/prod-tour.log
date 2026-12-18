@@ -1,0 +1,42 @@
+00:00.348  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/F40_Rosso_Corsa.blend"
+Rendering 01   /   Rosso Corsa ['Passenger', 'HeadOn', 'Plan', 'Track', 'Arch', 'Far', 'Beam', 'In', 'Crown', 'NoseSide', 'Brake', 'WheelFront', 'WheelRear', 'Flank', 'RearLine', 'QuarterLine', 'Bumper', 'Apron', 'Hero', 'Cab']
+Cycles GPU
+00:06.817  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Passenger.png'
+00:12.426  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/HeadOn.png'
+00:19.914  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Plan.png'
+00:25.541  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Track.png'
+00:32.796  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Arch.png'
+00:39.122  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Far.png'
+00:45.835  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Beam.png'
+00:52.777  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/In.png'
+00:59.753  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Crown.png'
+01:06.295  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/NoseSide.png'
+01:13.237  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Brake.png'
+01:20.365  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/WheelFront.png'
+01:27.749  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/WheelRear.png'
+01:34.162  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Flank.png'
+01:41.856  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/RearLine.png'
+01:49.028  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/QuarterLine.png'
+01:55.528  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Bumper.png'
+02:01.504  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Apron.png'
+02:09.074  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Hero.png'
+02:18.202  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Cab.png'
+Rendering 02   /   Officina ['Tour', 'EngineDeck', 'Door', 'DriverFootwell', 'Silencer']
+Cycles GPU
+02:26.867  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Tour.png'
+02:36.038  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/EngineDeck.png'
+02:45.130  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Door.png'
+02:55.379  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/DriverFootwell.png'
+03:04.209  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Silencer.png'
+Rendering 03   /   Strada ['Daylight', 'Bend']
+Cycles GPU
+03:11.118  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Daylight.png'
+03:16.806  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Bend.png'
+Rendering 04   /   Sera ['Evening', 'BlueHour']
+Cycles GPU
+03:23.160  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Evening.png'
+03:28.380  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/BlueHour.png'
+Done 29 views
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

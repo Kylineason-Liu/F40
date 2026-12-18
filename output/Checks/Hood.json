@@ -1,0 +1,125 @@
+{
+  "source": "F40_Stradale.blend",
+  "coordinates": "Design mm. Station x aft of the splitter, lateral y positive left. Grid 5 mm. Only the two composite panels up to 1,400 mm are used. Adjacent 10 mm chords must have 5 valid consecutive samples. Separate inserts are excluded.",
+  "interpretation": "This measures changes in surface direction. The transverse data include the intentional creases alongside the central section of the hood.",
+  "rows": 359,
+  "columns": 274,
+  "ray_count": 98366,
+  "panel_hits": 67025,
+  "longitudinal": {
+    "all": {
+      "count": 64577,
+      "mean_deg": 0.23731,
+      "p50_deg": 0.13301,
+      "p95_deg": 0.71945,
+      "p99_deg": 0.9921,
+      "peak_deg": 1.42444,
+      "peak_location_mm": [
+        1140,
+        -415
+      ],
+      "over_2deg": 0,
+      "over_5deg": 0
+    },
+    "central_plate": {
+      "count": 37437,
+      "mean_deg": 0.18045,
+      "p50_deg": 0.09028,
+      "p95_deg": 0.71583,
+      "p99_deg": 0.97295,
+      "peak_deg": 1.42444,
+      "peak_location_mm": [
+        1140,
+        -415
+      ],
+      "over_2deg": 0,
+      "over_5deg": 0
+    },
+    "ridge_zone": {
+      "count": 7494,
+      "mean_deg": 0.26049,
+      "p50_deg": 0.1841,
+      "p95_deg": 0.8583,
+      "p99_deg": 1.16033,
+      "peak_deg": 1.34044,
+      "peak_location_mm": [
+        1140,
+        -465
+      ],
+      "over_2deg": 0,
+      "over_5deg": 0
+    },
+    "fenders": {
+      "count": 19646,
+      "mean_deg": 0.33682,
+      "p50_deg": 0.29038,
+      "p95_deg": 0.68114,
+      "p99_deg": 0.92113,
+      "peak_deg": 1.20913,
+      "peak_location_mm": [
+        1280,
+        885
+      ],
+      "over_2deg": 0,
+      "over_5deg": 0
+    }
+  },
+  "transverse": {
+    "all": {
+      "count": 64389,
+      "mean_deg": 0.80048,
+      "p50_deg": 0.09293,
+      "p95_deg": 5.55111,
+      "p99_deg": 14.28302,
+      "peak_deg": 19.9248,
+      "peak_location_mm": [
+        435,
+        490
+      ],
+      "over_2deg": 5417,
+      "over_5deg": 3460
+    },
+    "central_plate": {
+      "count": 37897,
+      "mean_deg": 0.08419,
+      "p50_deg": 0.08039,
+      "p95_deg": 0.13078,
+      "p99_deg": 0.15549,
+      "peak_deg": 0.27557,
+      "peak_location_mm": [
+        975,
+        0
+      ],
+      "over_2deg": 0,
+      "over_5deg": 0
+    },
+    "ridge_zone": {
+      "count": 7184,
+      "mean_deg": 5.81397,
+      "p50_deg": 4.29524,
+      "p95_deg": 16.65469,
+      "p99_deg": 19.19126,
+      "peak_deg": 19.9248,
+      "peak_location_mm": [
+        435,
+        490
+      ],
+      "over_2deg": 4967,
+      "over_5deg": 3384
+    },
+    "fenders": {
+      "count": 19308,
+      "mean_deg": 0.34098,
+      "p50_deg": 0.18489,
+      "p95_deg": 0.89645,
+      "p99_deg": 3.86158,
+      "peak_deg": 5.74425,
+      "peak_location_mm": [
+        460,
+        -850
+      ],
+      "over_2deg": 450,
+      "over_5deg": 76
+    }
+  }
+}

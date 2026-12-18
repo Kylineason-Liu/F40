@@ -1,0 +1,40 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.193  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Source/F40_Refined.blend"
+Bonnet 54241 p95,max,>0.25,pts delta [0.02  0.066] 0 [287.26 794.26] angle,p95,>8deg 0.64 5
+Bonnet NACA_scoop 417 p95,max,>0.25,pts delta [0.013 0.014] 0 [592.51 272.89] angle,p95,>8deg 0.22 0
+Bonnet NACA 126 p95,max,>0.25,pts delta [0.008 0.008] 0 [802.74 229.8 ] angle,p95,>8deg 0.13 0
+Intercooler NACA_scoop 1601 p95,max,>0.25,pts delta [0.003 0.004] 0 [3498.74  741.75] angle,p95,>8deg 0.07 0
+Intercooler NACA 421 p95,max,>0.25,pts delta [0.001 0.001] 0 [3722.65  718.38] angle,p95,>8deg 0.05 0
+Optical housing 6102 p95,max,>0.25,pts delta [0.014 0.022] 0 [249.6  816.69] angle,p95,>8deg 0.22 1
+Retractable cover 9702 p95,max,>0.25,pts delta [0.009 0.021] 0 [ 29.02 289.  ] angle,p95,>8deg 0.22 0
+Flank 117257 p95,max,>0.25,pts delta [0.029 0.185] 0 [ 74.4 336.4] angle,p95,>8deg 1.36 172
+Door_scoop 2480 p95,max,>0.25,pts delta [0.014 0.022] 0 [2734.07  733.99] angle,p95,>8deg 0.14 1
+Door 238 p95,max,>0.25,pts delta [0.006 0.009] 0 [2783.01  710.53] angle,p95,>8deg 0.1 0
+Door_scoop_2 982 p95,max,>0.25,pts delta [0.013 0.018] 0 [2936.65  333.77] angle,p95,>8deg 0.15 0
+Door_2 218 p95,max,>0.25,pts delta [0.009 0.011] 0 [2954.73  323.91] angle,p95,>8deg 0.14 0
+Bonnet_2 54241 p95,max,>0.25,pts delta [0.02  0.066] 0 [287.26 794.26] angle,p95,>8deg 0.64 5
+Bonnet NACA_scoop_2 417 p95,max,>0.25,pts delta [0.013 0.014] 0 [592.51 272.89] angle,p95,>8deg 0.22 0
+Bonnet NACA_2 126 p95,max,>0.25,pts delta [0.008 0.008] 0 [802.74 229.8 ] angle,p95,>8deg 0.13 0
+Intercooler NACA_scoop_2 1601 p95,max,>0.25,pts delta [0.003 0.004] 0 [3498.74  741.75] angle,p95,>8deg 0.07 0
+Intercooler NACA_2 421 p95,max,>0.25,pts delta [0.001 0.001] 0 [3722.65  718.38] angle,p95,>8deg 0.05 0
+Optical housing_2 6102 p95,max,>0.25,pts delta [0.014 0.022] 0 [249.6  816.69] angle,p95,>8deg 0.22 1
+Retractable cover_2 9702 p95,max,>0.25,pts delta [0.009 0.021] 0 [ 29.02 289.  ] angle,p95,>8deg 0.22 0
+Flank_2 117257 p95,max,>0.25,pts delta [0.029 0.185] 0 [ 74.4 336.4] angle,p95,>8deg 1.36 172
+Door_scoop_2_2 2480 p95,max,>0.25,pts delta [0.014 0.022] 0 [2734.07  733.99] angle,p95,>8deg 0.14 1
+Door_2_2 238 p95,max,>0.25,pts delta [0.006 0.009] 0 [2783.01  710.53] angle,p95,>8deg 0.1 0
+Door_scoop_2_2_2 982 p95,max,>0.25,pts delta [0.013 0.018] 0 [2936.65  333.77] angle,p95,>8deg 0.15 0
+Door_2_2_2 218 p95,max,>0.25,pts delta [0.009 0.011] 0 [2954.73  323.91] angle,p95,>8deg 0.14 0
+Built shell 14.02
+Nose 33870 p95,max,>0.25,pts delta [0.034 0.099] 0 [680.43 343.6 ] angle,p95,>8deg 1.54 0
+Coda 15667 p95,max,>0.25,pts delta [0.013 0.039] 0 [-850.89  258.18] angle,p95,>8deg 0.21 1
+Built ends 14.96
+Clamshell 72324 p95,max,>0.25,pts delta [0.044 0.21 ] 0 [ 406.4  -718.86] angle,p95,>8deg 2.13 536
+Lexan 81930 p95,max,>0.25,pts delta [0.025 0.054] 0 [ 581.61 -611.85] angle,p95,>8deg 0.51 18
+Built glazing 25.22
+Built scene 802 25.30574607849121
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

@@ -1,0 +1,1297 @@
+{
+  "self_contact_counts": {
+    "Bonnet • composite shell 1": 0,
+    "Bonnet NACA • inclined floor": 0,
+    "Intercooler NACA • side walls": 0,
+    "Intercooler NACA • inclined floor": 0,
+    "Optical housing • glass": 0,
+    "Lamp door • recessed frame": 0,
+    "Retractable cover": 0,
+    "Upper flank • rolled edge": 0,
+    "Flank • flares and door": 0,
+    "Door • upper inlet • side walls": 0,
+    "Door • upper inlet • inclined floor": 0,
+    "Door • brake duct • side walls": 0,
+    "Door • brake duct • inclined floor": 0,
+    "Quarter gills • rolled mouth": 0,
+    "Quarter gills • inlet": 0,
+    "Gills • collector": 0,
+    "Gills • sloping vanes": 0,
+    "Quarter gills • rolled mouth.001": 0,
+    "Quarter gills • inlet.001": 0,
+    "Gills • collector.001": 0,
+    "Gills • sloping vanes.001": 0,
+    "Quarter gills • rolled mouth.002": 0,
+    "Quarter gills • inlet.002": 0,
+    "Gills • collector.002": 0,
+    "Gills • sloping vanes.002": 0,
+    "Quarter gills • rolled mouth.003": 0,
+    "Quarter gills • inlet.003": 0,
+    "Gills • collector.003": 0,
+    "Gills • sloping vanes.003": 0,
+    "Rub strip • flank": 0,
+    "Rub strip • flank.001": 0,
+    "Rub strip • flank.002": 0,
+    "Rub strip • flank.003": 0,
+    "Front wing • rolled outlet": 0,
+    "Front wing • exit well": 0,
+    "Front wing • shadow": 0,
+    "Front wing • vane": 0,
+    "Front wing • vane.001": 0,
+    "Front wing • vane.002": 0,
+    "Front wing • vane.003": 0,
+    "Front wing • vane.004": 0,
+    "Front wing • vane.005": 0,
+    "Front wing • vane.006": 0,
+    "Front wing • vane.007": 0,
+    "Front wing • vane.008": 0,
+    "Front wing • vane.009": 0,
+    "Front wing • vane.010": 0,
+    "Front wing • vane.011": 0,
+    "Front wing • vane.012": 0,
+    "Front wing • vane.013": 0,
+    "Front wing • vane.014": 0,
+    "Front wing • vane.015": 0,
+    "Front wing • vane.016": 0,
+    "Front wing • vane.017": 0,
+    "Bonnet • composite shell -1": 0,
+    "Bonnet NACA • inclined floor.001": 0,
+    "Intercooler NACA • side walls.001": 0,
+    "Intercooler NACA • inclined floor.001": 0,
+    "Optical housing • glass.001": 0,
+    "Lamp door • recessed frame.001": 0,
+    "Retractable cover.001": 0,
+    "Upper flank • rolled edge.001": 0,
+    "Flank • flares and door.001": 0,
+    "Door • upper inlet • side walls.001": 0,
+    "Door • upper inlet • inclined floor.001": 0,
+    "Door • brake duct • side walls.001": 0,
+    "Door • brake duct • inclined floor.001": 0,
+    "Quarter gills • rolled mouth.004": 0,
+    "Quarter gills • inlet.004": 0,
+    "Gills • collector.004": 0,
+    "Gills • sloping vanes.004": 0,
+    "Quarter gills • rolled mouth.005": 0,
+    "Quarter gills • inlet.005": 0,
+    "Gills • collector.005": 0,
+    "Gills • sloping vanes.005": 0,
+    "Quarter gills • rolled mouth.006": 0,
+    "Quarter gills • inlet.006": 0,
+    "Gills • collector.006": 0,
+    "Gills • sloping vanes.006": 0,
+    "Quarter gills • rolled mouth.007": 0,
+    "Quarter gills • inlet.007": 0,
+    "Gills • collector.007": 0,
+    "Gills • sloping vanes.007": 0,
+    "Rub strip • flank.004": 0,
+    "Rub strip • flank.005": 0,
+    "Rub strip • flank.006": 0,
+    "Rub strip • flank.007": 0,
+    "Front wing • rolled outlet.001": 0,
+    "Front wing • exit well.001": 0,
+    "Front wing • shadow.001": 0,
+    "Front wing • vane.018": 0,
+    "Front wing • vane.019": 0,
+    "Front wing • vane.020": 0,
+    "Front wing • vane.021": 0,
+    "Front wing • vane.022": 0,
+    "Front wing • vane.023": 0,
+    "Front wing • vane.024": 0,
+    "Front wing • vane.025": 0,
+    "Front wing • vane.026": 0,
+    "Front wing • vane.027": 0,
+    "Front wing • vane.028": 0,
+    "Front wing • vane.029": 0,
+    "Front wing • vane.030": 0,
+    "Front wing • vane.031": 0,
+    "Front wing • vane.032": 0,
+    "Front wing • vane.033": 0,
+    "Front wing • vane.034": 0,
+    "Front wing • vane.035": 0,
+    "Nose • moulding": 0,
+    "Bumper • perimeter insert": 0,
+    "Radiator inlet": 0,
+    "Intake • dark rebate": 0,
+    "Brake inlet": 0,
+    "Intake • dark rebate.001": 0,
+    "Brake inlet.001": 0,
+    "Intake • dark rebate.002": 0,
+    "Coda • rear fascia": 0,
+    "Bumper • perimeter insert.001": 0,
+    "Tail frame • bridge": 0,
+    "Tail lamp • returning seal": 0,
+    "Tail lamp • moulded prisms": 0,
+    "Tail lamp • returning seal.001": 0,
+    "Tail lamp • moulded prisms.001": 0,
+    "Fog • lens": 0,
+    "Fog • faceted cup": 0,
+    "Tail frame • bridge.001": 0,
+    "Tail lamp • returning seal.002": 0,
+    "Tail lamp • moulded prisms.002": 0,
+    "Tail lamp • returning seal.003": 0,
+    "Tail lamp • moulded prisms.003": 0,
+    "Fog • lens.001": 0,
+    "Fog • faceted cup.001": 0,
+    "Diffuser • radiused returns": 0,
+    "Diffuser • radiused returns.001": 0,
+    "Diffuser • side cooling vane": 0,
+    "Diffuser • side cooling vane.001": 0,
+    "Diffuser • side cooling vane.002": 0,
+    "Undertray • outer fence": 0,
+    "Diffuser • radiused returns.002": 0,
+    "Diffuser • radiused returns.003": 0,
+    "Diffuser • side cooling vane.003": 0,
+    "Diffuser • side cooling vane.004": 0,
+    "Diffuser • side cooling vane.005": 0,
+    "Undertray • outer fence.001": 0,
+    "Windshield • curved laminate": 0,
+    "Cabin • cant rail": 0,
+    "Side window • safety glass": 0,
+    "Cabin • cant rail.001": 0,
+    "Side window • safety glass.001": 0,
+    "Roof • crown": 0,
+    "Clamshell • engine surround": 0,
+    "Lexan • ventilated engine hatch": 0,
+    "Wing • endplate • F40": 0,
+    "Wing • endplate": 0,
+    "Ala • transverse blade": 0,
+    "Quad lamp • housing": 0,
+    "Quad lamp • lens return": 0,
+    "Quad lamp • reflector": 0,
+    "Quad lamp • formed bowl": 0,
+    "Quad lamp • fluted glass": 0,
+    "Direction indicator • housing": 0,
+    "Direction indicator • lens return": 0,
+    "Direction indicator • reflector": 0,
+    "Direction indicator • formed bowl": 0,
+    "Direction indicator • fluted glass": 0,
+    "Direction indicator • diffusion matrix": 0,
+    "Direction indicator • knurled centre": 0,
+    "Quad lamp • housing.001": 0,
+    "Quad lamp • lens return.001": 0,
+    "Quad lamp • reflector.001": 0,
+    "Quad lamp • formed bowl.001": 0,
+    "Quad lamp • fluted glass.001": 0,
+    "Direction indicator • housing.001": 0,
+    "Direction indicator • lens return.001": 0,
+    "Direction indicator • reflector.001": 0,
+    "Direction indicator • formed bowl.001": 0,
+    "Direction indicator • fluted glass.001": 0,
+    "Direction indicator • diffusion matrix.001": 0,
+    "Direction indicator • knurled centre.001": 0,
+    "Mirror • shell": 0,
+    "Mirror • glass": 0,
+    "Mirror • shell.001": 0,
+    "Mirror • glass.001": 0,
+    "Speedline • face": 0,
+    "Speedline • face.001": 0,
+    "Speedline • face.002": 0,
+    "Speedline • face.003": 0,
+    "Bucket • padded upholstery": 0,
+    "Bucket • carbon shell": 0,
+    "Seat belt": 0,
+    "Bucket • padded upholstery.001": 0,
+    "Bucket • carbon shell.001": 0,
+    "Seat belt.001": 0,
+    "Transmission fin": 0,
+    "Transmission fin.001": 0,
+    "Transmission fin.002": 0,
+    "Transmission fin.003": 0,
+    "Transmission fin.004": 0,
+    "Transmission fin.005": 0,
+    "Transmission fin.006": 0,
+    "Transmission fin.007": 0,
+    "Transmission fin.008": 0,
+    "Intercooler • core": 0,
+    "Intercooler • core.001": 0,
+    "Sill • inside flange": 0,
+    "Sill • inside flange.001": 0
+  },
+  "evaluated": {
+    "vertices": 2382188,
+    "polygons": 2638037,
+    "objects": 3724
+  },
+  "collections": {
+    "01 · Body   /   coachwork": 257,
+    "02 · Body   /   air dams and lenses": 392,
+    "03 · Greenhouse   /   glazing and pillars": 144,
+    "03b · Aero   /   rear wing": 27,
+    "05 · Lighting   /   Carello optics": 122,
+    "06 · Hardware   /   enamel and mirrors": 111,
+    "04 · Running gear   /   Front · L": 163,
+    "04 · Running gear   /   Front · R": 163,
+    "04 · Running gear   /   Rear · L": 163,
+    "04 · Running gear   /   Rear · R": 163,
+    "07 · Cockpit   /   tub and buckets": 164,
+    "07b · Cockpit   /   instruments": 610,
+    "08 · Mechanical   /   rear chassis": 285,
+    "08b · Mechanical   /   induction": 524,
+    "08c · Mechanical   /   floor and suspension": 436
+  },
+  "used_materials": 128,
+  "measured_mm": {
+    "length": 4358.001,
+    "body_width": 1970.012,
+    "height": 1124.0,
+    "width_including_mirrors": 2061.107,
+    "wheelbase": 2450.0,
+    "track_front": 1594.0,
+    "track_rear": 1606.0,
+    "overhang_front": 1048.0,
+    "overhang_rear": 860.0
+  },
+  "nominal_mm": {
+    "length": 4358,
+    "body_width": 1970,
+    "height": 1124,
+    "wheelbase": 2450,
+    "track_front": 1594,
+    "track_rear": 1606,
+    "overhang_front": 1048,
+    "overhang_rear": 860
+  },
+  "invalid": [],
+  "difference_mm": {
+    "length": 0.001,
+    "body_width": 0.012,
+    "height": 0.0,
+    "wheelbase": 0.0,
+    "track_front": 0.0,
+    "track_rear": 0.0,
+    "overhang_front": 0.0,
+    "overhang_rear": 0.0
+  },
+  "fit_checks": [
+    {
+      "part": "Dead pedal",
+      "against": [
+        "Wheel house",
+        "Toe board • side",
+        "P Zero •"
+      ],
+      "object_pairs": 546,
+      "mesh_tests": 12
+    },
+    {
+      "part": "Pedal • drilling",
+      "against": [
+        "Wheel house",
+        "Toe board • side",
+        "Dead pedal"
+      ],
+      "object_pairs": 1960,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Seat belt",
+      "against": [
+        "Restraint • through slot",
+        "Restraint • lip",
+        "Bolster • outer welt"
+      ],
+      "object_pairs": 32,
+      "mesh_tests": 10
+    },
+    {
+      "part": "Belt • web edge",
+      "against": [
+        "Bucket • padded",
+        "Bucket • carbon shell",
+        "Bucket • carbon rail",
+        "Restraint • lip",
+        "Restraint • through slot"
+      ],
+      "object_pairs": 80,
+      "mesh_tests": 28
+    },
+    {
+      "part": "Belt • lock slide",
+      "against": [
+        "Bucket • padded",
+        "Bucket • carbon shell",
+        "Bucket • moulded"
+      ],
+      "object_pairs": 16,
+      "mesh_tests": 6
+    },
+    {
+      "part": "Knob legend",
+      "against": [
+        "Gear knob"
+      ],
+      "object_pairs": 2,
+      "mesh_tests": 2
+    },
+    {
+      "part": "Handbrake • grip",
+      "against": [
+        "Centre tunnel • flocked",
+        "Centre tunnel • curved",
+        "Centre tunnel • trim"
+      ],
+      "object_pairs": 4,
+      "mesh_tests": 3
+    },
+    {
+      "part": "Brake inlet",
+      "against": [
+        "Radiator inlet",
+        "Optical housing •",
+        "Optical seal",
+        "Bonnet •",
+        "Splitter •",
+        "Bumper • perimeter",
+        "Upper flank •",
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 296,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Radiator inlet",
+      "against": [
+        "Optical housing •",
+        "Auxiliary •",
+        "Bonnet •",
+        "Splitter •",
+        "Bumper • perimeter",
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 153,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Grille • wire weave",
+      "against": [
+        "Nose • moulding",
+        "Bumper • perimeter",
+        "Splitter •",
+        "Optical housing •",
+        "Brake inlet",
+        "Radiator inlet",
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 378,
+      "mesh_tests": 6
+    },
+    {
+      "part": "Intake • dark rebate",
+      "against": [
+        "Optical housing •",
+        "Bonnet •",
+        "Nose • moulding",
+        "Auxiliary •",
+        "Splitter •",
+        "Upper flank •",
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 462,
+      "mesh_tests": 13
+    },
+    {
+      "part": "Defroster trace",
+      "against": [
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 1120,
+      "mesh_tests": 86
+    },
+    {
+      "part": "Direction indicator",
+      "against": [
+        "Quad lamp",
+        "Lamp •",
+        "Lamp bulb"
+      ],
+      "object_pairs": 3132,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Front wing • vane",
+      "against": [
+        "Front wing • exit well",
+        "Front wing • shadow",
+        "Front wing • rolled outlet",
+        "Front wing • lip"
+      ],
+      "object_pairs": 288,
+      "mesh_tests": 108
+    },
+    {
+      "part": "Front wing • exit well",
+      "against": [
+        "Flank • flares",
+        "Upper flank •",
+        "Arch return",
+        "P Zero",
+        "Door • sill",
+        "Carbon • inner door",
+        "Wheel house"
+      ],
+      "object_pairs": 48,
+      "mesh_tests": 4
+    },
+    {
+      "part": "Front wing • shadow",
+      "against": [
+        "Flank • flares",
+        "Upper flank •",
+        "Arch return",
+        "P Zero",
+        "Door • sill",
+        "Carbon • inner door",
+        "Wheel house"
+      ],
+      "object_pairs": 48,
+      "mesh_tests": 4
+    },
+    {
+      "part": "Gills • sloping",
+      "against": [
+        "Flank • flares",
+        "Upper flank •",
+        "Gills • collector",
+        "Arch return",
+        "P Zero",
+        "Wheel house",
+        "Coda •"
+      ],
+      "object_pairs": 232,
+      "mesh_tests": 24
+    },
+    {
+      "part": "Quarter gills • inlet",
+      "against": [
+        "Flank • flares",
+        "Upper flank •",
+        "Wheel house",
+        "Ala •",
+        "P Zero",
+        "Coda •"
+      ],
+      "object_pairs": 144,
+      "mesh_tests": 16
+    },
+    {
+      "part": "Flank • flares",
+      "against": [
+        "Bucket • padded",
+        "Carbon • inner door",
+        "Side window • safety",
+        "Door pocket",
+        "Mirror • shell",
+        "Mirror • glass",
+        "Lamp • central optic",
+        "Damper •",
+        "Interior •"
+      ],
+      "object_pairs": 68,
+      "mesh_tests": 4
+    },
+    {
+      "part": "Front wing • vane",
+      "against": [
+        "Flank • flares",
+        "Upper flank •",
+        "Arch lip",
+        "Arch return",
+        "P Zero",
+        "Bonnet • composite"
+      ],
+      "object_pairs": 648,
+      "mesh_tests": 92
+    },
+    {
+      "part": "Lexan • louvre",
+      "against": [
+        "Tubular brace",
+        "Intercooler • end tanks",
+        "Plenum •",
+        "Air box •"
+      ],
+      "object_pairs": 319,
+      "mesh_tests": 7
+    },
+    {
+      "part": "Retractable cover",
+      "against": [
+        "Lamp door • recessed frame",
+        "Bonnet • composite",
+        "Optical housing •",
+        "Optical seal",
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 248,
+      "mesh_tests": 10
+    },
+    {
+      "part": "Lamp door • recessed frame",
+      "against": [
+        "Optical housing •",
+        "Optical seal",
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 240,
+      "mesh_tests": 6
+    },
+    {
+      "part": "Optical housing • glass",
+      "against": [
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 224,
+      "mesh_tests": 112
+    },
+    {
+      "part": "Optical housing • depth",
+      "against": [
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 224,
+      "mesh_tests": 112
+    },
+    {
+      "part": "Optical housing • lining",
+      "against": [
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw"
+      ],
+      "object_pairs": 224,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Direction indicator • housing",
+      "against": [
+        "Quad lamp"
+      ],
+      "object_pairs": 88,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Bonnet • composite",
+      "against": [
+        "Quad lamp",
+        "Direction indicator",
+        "Lamp •",
+        "Lamp bulb",
+        "Lamp screw",
+        "Mirror • shell"
+      ],
+      "object_pairs": 228,
+      "mesh_tests": 114
+    },
+    {
+      "part": "Mirror • shell",
+      "against": [
+        "Mirror • glass",
+        "Side window • safety",
+        "Upper flank • rolled",
+        "Windshield • curved",
+        "Door • upper inlet",
+        "Drip seal",
+        "Bonnet •"
+      ],
+      "object_pairs": 96,
+      "mesh_tests": 6
+    },
+    {
+      "part": "Bosch • blade",
+      "against": [
+        "Windshield • curved",
+        "Bonnet • composite",
+        "Roof • crown"
+      ],
+      "object_pairs": 4,
+      "mesh_tests": 3
+    },
+    {
+      "part": "Wiper • arm",
+      "against": [
+        "Windshield • curved",
+        "Bonnet • composite"
+      ],
+      "object_pairs": 3,
+      "mesh_tests": 3
+    },
+    {
+      "part": "Mirror • glass",
+      "against": [
+        "Side window • safety",
+        "Upper flank • rolled"
+      ],
+      "object_pairs": 8,
+      "mesh_tests": 2
+    },
+    {
+      "part": "Mirror • plinth",
+      "against": [
+        "Side window • safety"
+      ],
+      "object_pairs": 4,
+      "mesh_tests": 0
+    },
+    {
+      "part": "P Zero •",
+      "against": [
+        "Wheel house",
+        "Arch lip",
+        "Arch return",
+        "Flank •",
+        "Toe board",
+        "Damper •",
+        "Rocker return"
+      ],
+      "object_pairs": 196,
+      "mesh_tests": 20
+    },
+    {
+      "part": "Door • upper inlet • inclined",
+      "against": [
+        "Carbon • inner door",
+        "Door pocket",
+        "B-pillar",
+        "Air inlet"
+      ],
+      "object_pairs": 20,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Door • brake duct • inclined",
+      "against": [
+        "Carbon • inner door",
+        "Door pocket",
+        "B-pillar",
+        "Air inlet"
+      ],
+      "object_pairs": 20,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Side window • safety",
+      "against": [
+        "B-pillar",
+        "Seat belt",
+        "Bucket •",
+        "Instrument •"
+      ],
+      "object_pairs": 164,
+      "mesh_tests": 20
+    },
+    {
+      "part": "Windshield • curved",
+      "against": [
+        "Dash • flocked",
+        "Instrument • coaming",
+        "Instrument • back",
+        "Gauge •",
+        "Dashboard •",
+        "Interior mirror • glass",
+        "Wiper • arm"
+      ],
+      "object_pairs": 25,
+      "mesh_tests": 8
+    },
+    {
+      "part": "Scuttle • black",
+      "against": [
+        "Dash • flocked",
+        "Instrument • coaming",
+        "Dashboard •",
+        "Instrument • back",
+        "Gauge •"
+      ],
+      "object_pairs": 23,
+      "mesh_tests": 1
+    },
+    {
+      "part": "Seat belt",
+      "against": [
+        "Bucket •",
+        "Carbon • inner door",
+        "Pillar",
+        "B-pillar",
+        "Door • sill",
+        "Seat runner"
+      ],
+      "object_pairs": 96,
+      "mesh_tests": 16
+    },
+    {
+      "part": "B-pillar",
+      "against": [
+        "Bucket • padded",
+        "Bucket • carbon shell",
+        "Bucket • rolled",
+        "Bucket • moulded"
+      ],
+      "object_pairs": 48,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Coda • rear fascia",
+      "against": [
+        "Carello",
+        "Fog •",
+        "Rear clamshell • catch",
+        "Screw"
+      ],
+      "object_pairs": 102,
+      "mesh_tests": 78
+    },
+    {
+      "part": "Wing • endplate",
+      "against": [
+        "Intercooler NACA",
+        "Lexan • ventilated"
+      ],
+      "object_pairs": 30,
+      "mesh_tests": 0
+    },
+    {
+      "part": "Lexan • ventilated",
+      "against": [
+        "Tubular brace",
+        "Engine • bolt",
+        "Intercooler •",
+        "Filter •",
+        "Manifold",
+        "Plenum •",
+        "Air box •",
+        "Rear rail"
+      ],
+      "object_pairs": 234,
+      "mesh_tests": 18
+    },
+    {
+      "part": "Tubular brace",
+      "against": [
+        "Plenum •",
+        "Intercooler •",
+        "Badge • plenum",
+        "Damper •",
+        "Air box •"
+      ],
+      "object_pairs": 87,
+      "mesh_tests": 51
+    }
+  ],
+  "intersections": [],
+  "mirror_shells": 2,
+  "rear_window_cutouts": 11,
+  "deck_slots": 6,
+  "wheel_centres_mm": {
+    "Axle   /   Front · L": [
+      1048.0,
+      797.0,
+      306.0
+    ],
+    "Axle   /   Front · R": [
+      1048.0,
+      -797.0,
+      306.0
+    ],
+    "Axle   /   Rear · L": [
+      3498.0,
+      803.0,
+      325.0
+    ],
+    "Axle   /   Rear · R": [
+      3498.0,
+      -803.0,
+      325.0
+    ]
+  },
+  "blender": "5.3.1",
+  "file": "F40_Stradale.blend",
+  "scenes": {
+    "01   /   Rosso Corsa": "Poster",
+    "02   /   Officina": "Workshop",
+    "03   /   Strada": "Strada",
+    "04   /   Sera": "Sera"
+  },
+  "units": "METRIC",
+  "scale": 1.0,
+  "cameras": [
+    "Aero",
+    "Apron",
+    "Arch",
+    "Axle",
+    "Bay",
+    "Beam",
+    "Bend",
+    "Berlinetta",
+    "BlueHour",
+    "Bow",
+    "Brake",
+    "Buckets",
+    "Bumper",
+    "Cab",
+    "Cabin",
+    "Chassis",
+    "Coachwork",
+    "Cockpit",
+    "Crown",
+    "Daylight",
+    "DetailSeats",
+    "Door",
+    "DoorPanel",
+    "Driver",
+    "DriverFootwell",
+    "DriverView",
+    "DriversSeat",
+    "Duct",
+    "EngineDeck",
+    "Evening",
+    "Far",
+    "Fender",
+    "Flank",
+    "Front",
+    "Gauges",
+    "Glass",
+    "Hatch",
+    "HeadOn",
+    "Hero",
+    "High",
+    "Horizon",
+    "In",
+    "Injection",
+    "Instruments",
+    "IntakeFace",
+    "IntakeNear",
+    "IntakePair",
+    "IntakeProfile",
+    "IntakeRake",
+    "IntakeSide",
+    "IntakeSweep",
+    "Interior",
+    "Lamp",
+    "LidAbove",
+    "LidFold",
+    "LidPair",
+    "LidPlan",
+    "LidPort",
+    "LidRake",
+    "LidStarboard",
+    "Line",
+    "Low",
+    "Mirror",
+    "MirrorLead",
+    "MirrorReturn",
+    "Momo",
+    "Motor",
+    "Nose",
+    "NoseProfile",
+    "NoseSide",
+    "OpenDoor",
+    "OpticsHigh",
+    "OpticsLeft",
+    "OpticsPlan",
+    "OpticsRight",
+    "Orbit_F40",
+    "Passenger",
+    "Piazza",
+    "Plan",
+    "Plenum",
+    "Poster",
+    "Powertrain",
+    "Profile",
+    "ProfileWide",
+    "Quarter",
+    "QuarterLine",
+    "Rear",
+    "RearLine",
+    "Rim",
+    "Roof",
+    "Sera",
+    "Shift",
+    "Side",
+    "SideRear",
+    "Signal",
+    "Silencer",
+    "Strada",
+    "Tail",
+    "Tour",
+    "Track",
+    "V8",
+    "Vent",
+    "WheelFront",
+    "WheelRear",
+    "Wing",
+    "Workshop"
+  ],
+  "assets": {
+    "brown_leather_Displacement.jpg": {
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "Carbon  /  twill 2x2": {
+      "packed": true,
+      "size": [
+        512,
+        512
+      ]
+    },
+    "denim_fabric_05_Displacement.jpg": {
+      "packed": true,
+      "size": [
+        2048,
+        2058
+      ]
+    },
+    "F40   /   Cabin": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "F40   /   Poster": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "F40   /   Sera": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "F40   /   Strada": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "F40   /   Tail": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "F40   /   V8": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "F40   /   Workshop": {
+      "packed": true,
+      "size": [
+        2560,
+        1600
+      ]
+    },
+    "P Zero • tread and shoulder grooves": {
+      "packed": true,
+      "size": [
+        640,
+        2048
+      ]
+    },
+    "scuba_suede_Displacement.jpg": {
+      "packed": true,
+      "size": [
+        2048,
+        2004
+      ]
+    },
+    "suburban_parking_area_4k.hdr": {
+      "packed": true,
+      "size": [
+        4096,
+        2048
+      ]
+    },
+    "tree_lined_driveway_4k.hdr": {
+      "packed": true,
+      "size": [
+        4096,
+        2048
+      ]
+    },
+    "urban_street_01_2k.hdr": {
+      "packed": true,
+      "size": [
+        2048,
+        1024
+      ]
+    },
+    "velour_velvet_Displacement.jpg": {
+      "packed": true,
+      "size": [
+        2048,
+        1972
+      ]
+    }
+  },
+  "unpacked_images": [],
+  "external_fonts": [],
+  "embedded_texts": [
+    "00  /  F40  /  Read me",
+    "build.py",
+    "carello.py",
+    "coachwork.py",
+    "cockpit.py",
+    "details.py",
+    "ends.py",
+    "engine.py",
+    "finishing_light.py",
+    "fitments.py",
+    "fixed_optics.py",
+    "foredeck_motion.py",
+    "forge.py",
+    "front_studies.py",
+    "glazing.py",
+    "headlamp_doors.py",
+    "inserts.py",
+    "inspect_model.py",
+    "intake.py",
+    "locations.py",
+    "materials.py",
+    "measure_foredeck.py",
+    "orbit_film.py",
+    "pack_stills.py",
+    "render.py",
+    "running.py",
+    "service.py",
+    "shell.py",
+    "studio.py",
+    "surface_probe.py",
+    "trimwork.py",
+    "wheels.py"
+  ],
+  "source_collections": {
+    "99 · Skydive   /   original, unaltered": {
+      "objects": 46,
+      "hidden": true
+    }
+  },
+  "design_check": {
+    "model_design_seams": {
+      "Hood to corner": {
+        "samples": 961,
+        "max_mm": 0.0
+      },
+      "Flank to corner": {
+        "samples": 961,
+        "max_mm": 0.0
+      },
+      "Front lip to hood": {
+        "samples": 196,
+        "max_mm": 0.0
+      },
+      "Tail to clamshell": {
+        "samples": 196,
+        "max_mm": 0.0
+      },
+      "Front to rocker": {
+        "samples": 92,
+        "max_mm": 7.7e-05
+      },
+      "Rear to rocker": {
+        "samples": 112,
+        "max_mm": 0.0
+      },
+      "Lower rear corner": {
+        "samples": 1,
+        "max_mm": 0.0
+      },
+      "Window sill": {
+        "samples": 310,
+        "max_mm": 0.0
+      },
+      "Cowl to hood": {
+        "samples": 201,
+        "max_mm": 6.7e-05
+      },
+      "Cowl to windscreen": {
+        "samples": 201,
+        "max_mm": 6.7e-05
+      },
+      "Roof front": {
+        "samples": 201,
+        "max_mm": 0.0
+      },
+      "Roof rear": {
+        "samples": 201,
+        "max_mm": 0.00013
+      },
+      "Roof to side glass": {
+        "samples": 201,
+        "max_mm": 0.0
+      },
+      "Quarter to side glass": {
+        "samples": 201,
+        "max_mm": 7e-06
+      },
+      "Engine cover": {
+        "samples": 201,
+        "max_mm": 0.0
+      }
+    },
+    "description": "Underlying panel, not insert edges. Change of inclination between consecutive 10 mm chords in physical longitudinal planes, sampled every 5 mm.",
+    "foredeck": [
+      {
+        "offset_mm": 0,
+        "station_peak_mm": 982,
+        "samples": 207,
+        "peak_deg": 0.6278,
+        "p95_deg": 0.5795
+      },
+      {
+        "offset_mm": 127,
+        "station_peak_mm": 987,
+        "samples": 207,
+        "peak_deg": 0.6351,
+        "p95_deg": 0.5913
+      },
+      {
+        "offset_mm": 275,
+        "station_peak_mm": 1085,
+        "samples": 206,
+        "peak_deg": 0.751,
+        "p95_deg": 0.6549
+      },
+      {
+        "offset_mm": 400,
+        "station_peak_mm": 1085,
+        "samples": 202,
+        "peak_deg": 0.8626,
+        "p95_deg": 0.7744
+      },
+      {
+        "offset_mm": 447,
+        "station_peak_mm": 1085,
+        "samples": 202,
+        "peak_deg": 0.9098,
+        "p95_deg": 0.8271
+      },
+      {
+        "offset_mm": 540,
+        "station_peak_mm": 1280,
+        "samples": 258,
+        "peak_deg": 0.6912,
+        "p95_deg": 0.5205
+      },
+      {
+        "offset_mm": 590,
+        "station_peak_mm": 1280,
+        "samples": 256,
+        "peak_deg": 0.6959,
+        "p95_deg": 0.4785
+      },
+      {
+        "offset_mm": 645,
+        "station_peak_mm": 1280,
+        "samples": 252,
+        "peak_deg": 0.7011,
+        "p95_deg": 0.5217
+      },
+      {
+        "offset_mm": 702,
+        "station_peak_mm": 1280,
+        "samples": 246,
+        "peak_deg": 0.7161,
+        "p95_deg": 0.5688
+      },
+      {
+        "offset_mm": 750,
+        "station_peak_mm": 1280,
+        "samples": 240,
+        "peak_deg": 0.742,
+        "p95_deg": 0.6302
+      },
+      {
+        "offset_mm": 786,
+        "station_peak_mm": 1280,
+        "samples": 232,
+        "peak_deg": 0.7727,
+        "p95_deg": 0.7153
+      },
+      {
+        "offset_mm": 817,
+        "station_peak_mm": 415,
+        "samples": 218,
+        "peak_deg": 0.83,
+        "p95_deg": 0.8222
+      },
+      {
+        "offset_mm": 845,
+        "station_peak_mm": 445,
+        "samples": 196,
+        "peak_deg": 0.9903,
+        "p95_deg": 0.943
+      },
+      {
+        "offset_mm": 870,
+        "station_peak_mm": 530,
+        "samples": 172,
+        "peak_deg": 0.9242,
+        "p95_deg": 0.822
+      }
+    ],
+    "samples": 3094,
+    "peak_deg": 0.9903,
+    "p95_deg": 0.6948
+  },
+  "check_summary": {
+    "valid_meshes": true,
+    "four_scenes": true,
+    "local_assets": true,
+    "dimensions_match_to_mm": true,
+    "source_hidden": true,
+    "feature_counts": true,
+    "selected_pairs_separate": true,
+    "skins_unfolded": true,
+    "analytic_edges_match": true
+  }
+}

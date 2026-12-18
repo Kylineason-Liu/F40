@@ -1,0 +1,9 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.459  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/F40_Rosso_Corsa.blend"
+Camera 360 frames, elevation 1.006725220458554 31.866411934156382
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

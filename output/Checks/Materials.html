@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>F40 · 北环材质对照</title>
+<style>
+*{box-sizing:border-box}
+:root{--red:#ff644c;--muted:#acb1b6;--line:#313539;--rule:1px solid var(--line);--coal:#111416;--paper:#f7f5ef;--mono:"SFMono-Regular",Menlo,Consolas,monospace;color-scheme:dark}
+body{margin:0;background:var(--coal);color:var(--paper);font:15px/1.52 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+main{width:min(1440px,96%,calc(164vh + 182px));margin:auto;padding:0 14px 32px}
+header,nav,#panel,#modes,.photoline,footer,#controls,#transport{display:flex;align-items:center}
+header,footer,.photoline,#panel{justify-content:space-between}
+header{padding:21px 0 18px;border-bottom:var(--rule);gap:20px}
+.logo{font-weight:810;letter-spacing:-1px;font-size:27px;line-height:1;font-style:italic}
+.logo span{margin-left:14px;font:13px var(--mono);letter-spacing:.08em;color:var(--muted)}
+a{color:#c3c7c9;text-decoration:none}
+a:hover{color:white;text-decoration:underline}
+nav{gap:22px;font-size:13px}
+#panel{padding:19px 0 14px;gap:18px;flex-wrap:wrap}
+#panel h1{font-size:20px;margin:0;font-weight:610}
+#panel h1 span{font:13px var(--mono);margin-right:18px;color:var(--red)}
+button{padding:8px 13px;border:var(--rule);cursor:pointer;background:transparent;color:var(--paper);font:inherit;font-size:13px;border-radius:2px;transition:background .13s}
+button:hover{background:#303438}
+button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button[aria-pressed=true]{background:#32363a;border-color:#737779;color:white}
+#controls{gap:16px}
+#modes{gap:0}
+#modes button+button{margin-left:-1px}
+#zoom{min-width:97px}
+#zoom[aria-pressed=true]{color:var(--red)}
+#stage{width:100%;aspect-ratio:16/9;overflow:hidden;position:relative;isolation:isolate;background:#181c20;--cut:50%}
+.photo,#before,#line,#drag{position:absolute;inset:0}
+.photo{object-fit:cover;width:100%;height:100%;user-select:none;pointer-events:none;transform-origin:var(--focus,50% 50%);transition:transform .28s}
+.zoomed .photo{transform:scale(2.08)}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0);pointer-events:none}
+#drag{opacity:0;margin:0;width:100%;height:100%;cursor:ew-resize;touch-action:pan-y}
+#drag::-webkit-slider-thumb{-webkit-appearance:none;width:1px;height:100%}
+#stage:focus-within{outline:2px solid var(--red)}
+#line{left:var(--cut);right:auto;width:2px;background:#fff;box-shadow:0 0 5px #1013158c;transform:translateX(-1px);pointer-events:none}
+#line b{position:absolute;top:50%;transform:translate(-48%,-50%);border-radius:50%;width:40px;height:40px;background:#f2f0ec;display:grid;place-items:center;color:#151718;font:600 20px var(--mono)}
+#stage.edge #line{display:none}
+.key{position:absolute;top:16px;padding:6px 11px;color:white;background:#141619c2;pointer-events:none;font:13px var(--mono)}
+.earlier{left:16px}.later{right:16px}
+.later i,.earlier i{background:var(--red);display:inline-block;width:7px;height:7px;margin:0 6px 1px 0}
+.earlier i{background:#abb2b7}
+#loading{padding:16px 28px;position:absolute;top:44%;left:50%;transform:translate(-50%);background:#181a1cee;z-index:5}
+.photoline{gap:18px;padding:16px 0 19px;border-bottom:var(--rule);color:#e1e1df}
+#info{font:13px var(--mono);white-space:nowrap;color:var(--muted)}
+#transport{gap:9px}
+#strip{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 12px;padding:19px 0}
+#strip button{padding:0 0 6px;border:none;min-width:0;text-align:left;color:#d8dbde;font-size:14px;border-bottom:2px solid transparent;background:transparent}
+#strip img{display:block;width:100%;height:auto;aspect-ratio:16/9;margin:0 0 7px;opacity:.74}
+#strip button:hover img,#strip button[aria-pressed=true] img{opacity:1}
+#strip button[aria-pressed=true]{border-bottom-color:var(--red);color:white}
+#strip span{padding:0 10px 0 2px;font:12px var(--mono);color:var(--muted)}
+#strip button[aria-pressed=true] span{color:var(--red)}
+footer{padding:18px 0 10px;gap:15px;border-top:var(--rule);font-size:13px;color:var(--muted);flex-wrap:wrap}
+@media(min-width:1200px){main{width:min(94%,1440px,calc(143vh + 30px))}#strip{grid-template-columns:repeat(10,1fr)}#strip button{font-size:12px}}
+@media(max-width:770px){main{width:100%;padding:0 15px 16px}header{padding:17px 0}nav{gap:14px}.logo span{display:none}#panel{padding:12px 0;gap:10px}#controls{justify-content:space-between;width:100%;gap:6px}#modes button{padding:7px 11px}#panel h1{font-size:18px}.photoline{display:grid;gap:9px;grid-template-columns:1fr auto;font-size:14px}.photoline #caption{grid-column:1/3;min-height:43px}#info{grid-column:1;grid-row:2}#transport{grid-row:2;grid-column:2}#strip{grid-template-columns:repeat(3,1fr);gap:13px 9px}#strip button{font-size:12px}#strip span{display:none}#line b{width:28px;height:28px;font-size:16px}#stage .key{top:6px;font-size:11px}.earlier{left:6px}.later{right:6px}.minor{display:none}#stage{width:calc(100% + 30px);margin:0 -15px}#zoom{min-width:80px;padding:7px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo">F40<span>NORDSCHLEIFE　/　SURFACES</span></div><nav><a href="DrivingPosition.jpg">坐姿 ↗</a><a href="index.html" class="minor">车模环视 ↗</a><a href="CameraRoll.jpg">13 个机位 ↗</a></nav></header>
+<section id="panel"><h1><span id="position"></span><b id="topic"></b></h1>
+<div id="controls">
+<div id="modes"><button data-set="100">上版</button><button data-set="50">拖动对比</button><button data-set="0">新版</button></div>
+<button id="zoom" aria-pressed="false">放大细节</button></div></section>
+<div id="stage">
+<img id="revised" class="photo" alt="新版静帧"><div id="before"><img id="previous" class="photo" alt="上版静帧"></div>
+<div id="loading" role="status">正在载入</div>
+<div id="line"><b>‹›</b></div>
+<span class="key earlier"><i></i>A　上版</span><span class="key later"><i></i>B　新版</span>
+<input type="range" id="drag" min="0" max="100" value="50" step=".2" aria-label="左右拖动调整上版画面所占比例"></div>
+<div class="photoline"><div id="caption" aria-live="polite"></div><div id="info"></div>
+<div id="transport"><button id="back" aria-label="上一镜">←</button><button id="forward" aria-label="下一镜">→</button><a id="raw" target="_blank" rel="noopener">原图 ↗</a></div></div>
+<div id="strip" aria-label="同机位静帧"></div>
+<footer><span>两版均取自同一时刻的 1080p 无损静帧，保留各自调色，省去视频压缩与额外颗粒。</span><span>拖动分界线　·　[ 和 ] 切换机位　·　Z 放大</span></footer>
+</main>
+<script>
+'use strict';
+const data=[
+[138,'前盖与车门','清漆的高光边缘变柔，车门在背光处仍能反映路面的明暗。',42,47],
+[17,'轮拱与路尘','留意黑色饰条两侧的颗粒大小、轮拱上沿和车身下方的路尘。',32,51],
+[194,'水泥与接缝','观察轮胎后方的混凝土板、磨痕和接缝，以及排气口两侧的漆面。',63,79],
+[449,'柏油与车鼻','路面骨料、细裂纹和轮胎磨痕随车身运动产生不同长度的拖影。',54,67],
+[584,'侧裙与树影','比较阳光直射下的红漆、后翼上的反光和路旁护栏的斑驳程度。',54,52],
+[61,'林地与草坪','看弯道内侧草坪上青绿和枯黄的交错，以及树冠之间的阴影。',53,40],
+[647,'前挡与路肩','对照前挡玻璃下沿、仪表罩和远处红白路肩的表面起伏。',37,64],
+[352,'皮革与植绒','从方向盘握持区看到仪表台，皮革细纹和深色绒面受光方式不同。',62,42],
+[385,'换挡与手套','比较手套、袖口和金属挡板。缝线与褶皱会随手部移动。',49,57],
+[399,'大腿与座垫','右大腿沿髋关节至膝盖伸展，布料只在受压处和膝盖周围起褶。',24,48]
+];
+const el=x=>document.getElementById(x), stage=el('stage'), slider=el('drag');
+const pad=n=>String(n).padStart(2,'0'), loc=(key,fr)=>'Surfaces/'+key+'-'+String(fr).padStart(4,'0')+'.png';
+let selected=0, request=0;
+function compare(n){
+  n=Number(n);slider.value=n;stage.style.setProperty('--cut',n+'%');
+  stage.classList.toggle('edge',n===0||n===100);
+  document.querySelector('.earlier').hidden=n<22;
+  document.querySelector('.later').hidden=n>78;
+  document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.set===(n===0||n===100?n:50)));
+}
+async function show(n){
+  const ticket=++request;selected=(n+data.length)%data.length;
+  const [frame,title,cap,x,y]=data[selected];
+  const path=loc('B',frame), pair=[new Image(),new Image()];
+  el('loading').hidden=false;el('loading').textContent='正在载入';
+  pair[0].src=loc('A',frame);pair[1].src=path;
+  try{await Promise.all(pair.map(k=>k.decode()))}
+  catch(err){if(ticket===request)el('loading').textContent='未找到静帧';return}
+  if(ticket!==request)return;
+  el('previous').src=pair[0].src;el('revised').src=pair[1].src;
+  el('raw').href=path;el('loading').hidden=true;
+  stage.style.setProperty('--focus',x+'% '+y+'%');
+  el('position').textContent=pad(selected+1)+' / '+data.length;el('topic').textContent=title;
+  el('caption').textContent=cap;
+  el('info').textContent='F'+String(frame).padStart(3,'0')+'    /    '+((frame-1)/30).toFixed(2)+' s';
+  for(const [i,k] of Array.from(el('strip').children).entries())k.setAttribute('aria-pressed',i===selected);
+  stage.dataset.frame=frame;
+}
+function zoom(){const z=stage.classList.toggle('zoomed');el('zoom').setAttribute('aria-pressed',z);el('zoom').textContent=z?'查看全景':'放大细节'}
+for(const [i,[fr,title]] of data.entries()){
+ const b=document.createElement('button'),im=new Image(),id=document.createElement('span');
+ im.src=loc('T',fr).replace('.png','.jpg');im.alt='';
+ id.textContent=pad(i+1);b.append(im,id,title);b.onclick=()=>show(i);el('strip').appendChild(b)
+}
+el('back').onclick=()=>show(selected-1);el('forward').onclick=()=>show(selected+1);
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>compare(b.dataset.set));
+slider.oninput=()=>compare(slider.value);
+el('zoom').onclick=zoom;
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='[')show(selected-1);if(e.key===']')show(selected+1);if(e.key.toLowerCase()==='z')zoom()});
+show(0);compare(50);
+</script>
+</body>
+</html>

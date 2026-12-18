@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F40 / Surface studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121418;color:#f5f4ef;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",Arial,sans-serif}
+main{max-width:1290px;margin:auto;padding:26px 32px 70px}a{color:#f6bf9b;text-decoration:none}a:hover{text-decoration:underline}button,select{font:inherit;font-size:14px;background:#23262c;color:#e8e3da;padding:8px 14px;border:1px solid #43484e;border-radius:4px;cursor:pointer}
+button.active{background:#f4eee0;color:#1e1f21;border-color:#f4eee0}button:hover{border-color:#e25d41}nav,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.brand{letter-spacing:.16em;font-size:12px;color:#ccc9be}.slash{color:#ef5d45}header{padding:12px 0 24px;border-bottom:1px solid #34363b}
+h1,h2{line-height:1.08;letter-spacing:-.034em;margin:0;padding:14px 0 5px;font-weight:590}h1{font-size:clamp(30px,5vw,60px)}
+h2{font-size:27px}nav{margin:20px 0 16px}.z{flex:1}figure{margin:0}figcaption,p{font-size:15px;color:#acafb3;max-width:910px;margin:10px 0}
+.box{border-radius:4px;overflow:hidden;background:#080b0e;position:relative;margin-top:15px;display:flex;justify-content:center}
+img{display:block;width:100%;object-fit:contain;max-height:75vh}#compareBox>div{position:relative;display:inline-block;overflow:hidden}
+#model,#grid,#rule{position:absolute;top:0;left:0;bottom:0;pointer-events:none}
+#rule{width:1px;background:white;left:50%}#grid{right:0;display:none;background:repeating-linear-gradient(to right,transparent 0,transparent calc(5% - 1px),#ccc4 calc(5% - 1px),#ccc4 5%),repeating-linear-gradient(to bottom,transparent 0,transparent calc(10% - 1px),#ccc4 calc(10% - 1px),#ccc4 10%)}
+.drag{touch-action:none;cursor:ew-resize;user-select:none;-webkit-user-select:none}input{accent-color:#f7704c}
+input[type=range]{flex:1;min-width:90px}summary{cursor:pointer}section{padding:22px 0;border-top:1px solid #34363b;margin-top:26px}
+em{font-style:normal;font-variant-numeric:tabular-nums;color:#fcad87}
+#metrics{margin-top:12px;display:flex;gap:4px 22px;flex-wrap:wrap;font-size:14px;color:#b6b7bb}b{font-weight:540}
+small{color:#acb1b5}code{font-size:13px}label{font-size:14px} #data{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:8px 11px;white-space:nowrap;border-bottom:1px solid #34363b}th{color:#b5b8b8}td:first-child,th:first-child{text-align:left}
+@media(max-width:700px){main{padding:18px 13px 40px}button,select{padding:7px 10px}h2{font-size:24px}p,figcaption{font-size:13px}}
+</style>
+</head><body><main>
+<header><div class="brand">FERRARI F40 <span class="slash"> / </span> NORDSCHLEIFE &nbsp; <span class="slash">01</span> &nbsp; BODY STUDIES</div>
+<h1>车身与光影检查</h1>
+<p>拖动竖线比较照片和模型。每个机位都使用同一辆车，车身尺寸和零件位置保持一致。</p><div class="flex" style="font-size:14px;padding-top:7px"><a href="#angles">108 个环视角度</a>　<a href="#shelf">34 张静帧</a>　<a href="#stripes">反射条纹</a>　<a href="#measured">轮廓偏差</a>　<a href="Materials.html">材质放大对照</a>　<a href="DrivingPosition.jpg">驾驶员坐姿</a>　<a href="LightComparison.jpg">光影对照</a>　<a href="CabinDetails.jpg">内饰对照</a>　<a href="DoorInlets.jpg">侧风道</a>　<a href="CameraRoll.jpg">赛道镜头</a>　<a href="SteeringMotion.mp4">转向慢放</a>　<a href="Cockpit.jpg">换挡动作</a></div></header>
+<nav id="views"></nav>
+<div class="flex"><span>左</span><select id="compare"><option value="ref">实车照片</option><option value="at">上版模型</option></select><span class="z"></span><label><input type="checkbox" id="grids"> 网格</label><label><input type="checkbox" id="super"> 叠图</label><span class="z"></span><span>右 · 本次修订</span></div>
+<figure>
+<div class="box"><div id="compareBox" class="drag"><div><img alt="实拍或旧版" draggable="false" id="ref"><img id="model" alt="改进后的模型" draggable="false"><div id="grid"></div><div id="rule"></div></div></div></div>
+<div class="flex"><small id="left"></small><input type="range" min="0" max="1000" id="ratio" value="500" aria-label="对照位置"><small>本次修订</small><button id="reset">居中</button></div>
+<figcaption id="notes"></figcaption></figure>
+<div id="metrics"></div>
+<section id="angles"><h2>环视</h2>
+<p>每圈 36 个方位，间隔 10°。拖动车身或按左右方向键转动，切换高度查看曲面反射。</p>
+<div class="flex" id="rings"></div><figure>
+<div class="box"><img alt="环视角度" draggable="false" id="spin" class="drag"></div>
+<div class="flex"><button id="play">播放一圈</button><input type="range" id="turn" min="0" max="35" value="3" aria-label="方位"><em id="deg"></em></div>
+</figure></section>
+<section id="stripes"><h2>反射条纹</h2><p>将两组周期条纹依次映在红色漆面上，检查大曲面有无突然反折。翻灯、风口、接缝和钣金折线会自然中断条纹。</p>
+<div class="flex"><select id="stripeView"></select><button id="sw1" class="active">第一组</button><button id="sw2">第二组</button></div>
+<div class="box"><img alt="曲面反射条纹" id="stripe"></div></section>
+<section id="shelf"><h2>静态车模</h2>
+<p>选择整车角度、局部细节、座舱或发动机舱。点开原图可以按原分辨率检查材质和装配。</p>
+<div class="flex"><select id="gallerySelect" aria-label="选择车模静帧"></select><button id="stillPrev">上一张</button><button id="stillNext">下一张</button><span class="z"></span><em id="indexCount"></em><a href="../Views/Poster.png" id="openStill">打开原图 ↗</a></div>
+<div class="box"><img id="photograph" alt="静态模型"></div>
+</section>
+<section id="measured"><h2>轮廓偏差</h2>
+<p>在照片和渲染中以车身水平跨度为 1,000 个单位。每条轮廓沿水平方向取 39 个位置，比对投影的纵向偏差。表内是偏差的绝对值，拍摄机位、车型年份和遮挡都会影响读数。此表不能换算成实车制造误差。</p>
+<div id="data"></div>
+<p>正面、尾部、正侧和低角度来自 <a href="https://rmsothebys.com/auctions/dd24/lots/r0036-1990-ferrari-f40/">RM Sotheby’s 1990 年 F40，底盘号 84169</a>。俯视采用 <a href="https://revivalsportscars.com/gallery/ferrari-f40/ferrari-f40-1988-classic-top-view-red/">Revival Sports Cars 1988 年 F40</a>，后视镜与车窗在不同年份车辆上的投影有差别。仅供本地校对，照片权利归原作者。</p>
+<p><a href="Contours.csv">查看 273 个采样点</a> &nbsp;·&nbsp; <a href="Dimensions.json">Blender 测量结果</a> &nbsp;·&nbsp; <a href="Front.json">灯罩与风道</a> &nbsp;·&nbsp; <a href="Hood.json">前盖曲率</a> &nbsp;·&nbsp; <a href="Doors.json">翻灯盖间隙</a></p>
+</section>
+</main>
+<script>
+const $=i=>document.getElementById(i), names={Front:'正面',Low:'左前低角度',Driver:'左侧',Roof:'俯视',SideRear:'右后低角度',Rear:'尾部',RoofB:'俯视下缘'};
+const notes={Front:'留意两侧后视镜的轮廓、倾斜的风挡和前保险杠的过渡。玻璃的亮度和反射取决于摄影棚布光。',Driver:'沿鼻尖、前轮眉、车顶和尾翼检查轮廓。前盖保留前轮两侧的抬升和中部的轻微下凹。',Low:'从低角度观察前唇、轮毂、车门风道和车窗。摄影棚的地面与实拍反射不同。',Rear:'查看圆形灯组、中部格栅、尾翼支柱和下部扩散器。引擎罩与轮胎亮度会随棚灯位置变化。',SideRear:'从斜后方检查后视镜、后轮拱、冷却槽和尾翼的转折。',Roof:'实拍来自另一辆早期 F40。右侧后视镜投影偏后，未将它单独推到与这张照片完全重合的位置。'};
+const readings={"at": {"Driver": {"mean": 2.63, "peak": 8.896, "median": 1.7366}, "Front": {"mean": 3.3185, "peak": 18.5732, "median": 2.4081}, "Rear": {"mean": 1.3695, "peak": 7.5574, "median": 1.0424}, "Low": {"mean": 1.3527, "peak": 7.1718, "median": 0.7991}, "SideRear": {"mean": 3.0862, "peak": 9.282, "median": 2.7642}, "Roof": {"mean": 3.4885, "peak": 29.1275, "median": 2.3406}, "RoofB": {"mean": 4.8194, "peak": 37.9048, "median": 3.4463}}, "now": {"Driver": {"mean": 2.3355, "peak": 6.9604, "median": 1.8769}, "Front": {"mean": 2.2793, "peak": 5.9596, "median": 2.2879}, "Rear": {"mean": 1.664, "peak": 6.4728, "median": 1.3928}, "Low": {"mean": 1.3991, "peak": 7.4066, "median": 1.1793}, "SideRear": {"mean": 3.432, "peak": 10.2875, "median": 3.1748}, "Roof": {"mean": 3.506, "peak": 29.1971, "median": 2.3388}, "RoofB": {"mean": 3.2615, "peak": 9.1505, "median": 3.4879}}};
+const basepath='Study/';
+let key='Front',ring='04',running=false,which=1;
+function makeBtn(p,id,label,fun){const b=document.createElement('button');b.textContent=label;b.dataset.x=id;b.onclick=()=>fun(id);$(p).appendChild(b)}
+for(let k of Object.keys(names).slice(0,6))makeBtn('views',k,names[k],k=>{key=k;load()});
+function mark(p,k){for(const b of $(p).children)b.classList.toggle('active',b.dataset.x===k)}
+function split(){let v=+$('ratio').value/10,opacity=$('super').checked;$('model').style.opacity=opacity?1-v/100:1;$('model').style.clipPath=opacity?'none':'inset(0 0 0 '+v+'%)';$('rule').style.display=opacity?'none':'block';$('rule').style.left=v+'%';$('grid').style.display=$('grids').checked?'block':'none'}
+function load(){mark('views',key);let kind=$('compare').value;$('ref').src=basepath+kind+'-'+key+'.webp';$('model').src=basepath+'now-'+key+'.webp';$('left').textContent=kind==='ref'?'实拍':'上版';$('notes').textContent=notes[key];let now=readings.now[key],at=readings.at[key];
+$('metrics').innerHTML='<span>轮廓平均偏差 &nbsp; '+at.mean.toFixed(2)+' → <em>'+now.mean.toFixed(2)+'</em></span><span>最大偏差 &nbsp; '+at.peak.toFixed(2)+' → <em>'+now.peak.toFixed(2)+'</em></span>'+(key==='Roof'?'<span>当前显示上缘数据</span>':'');split()}
+$('compare').onchange=load;$('reset').onclick=()=>{$('ratio').value=500;split()}; for(let k of ['ratio','super','grids'])$(k).oninput=split;
+function drag(k,start,move){let a=$(k);a.onpointerdown=e=>{a.setPointerCapture(e.pointerId);start(e.clientX);move(e.clientX)};a.onpointermove=e=>{if(a.hasPointerCapture(e.pointerId))move(e.clientX)}}
+drag('compareBox',x=>{},x=>{let r=$('compareBox').getBoundingClientRect();$('ratio').value=1000*(x-r.left)/r.width;split()});
+for(let r of ['04','18','42'])makeBtn('rings',r,'俯角 '+Number(r)+'°',id=>{ring=id;spin()});
+function spin(){mark('rings',ring);let n=Number($('turn').value);$('spin').src=basepath+'p'+ring+'-'+n+'.webp';$('deg').textContent=n*10+'°'}
+function stop(){clearInterval(running);running=false;$('play').textContent='播放一圈'}
+function step(n){$('turn').value=(Number($('turn').value)+n+36)%36;spin()}
+let sx=0,sn=0;drag('spin',x=>{stop();sx=x;sn=+$('turn').value},x=>{$('turn').value=((sn+Math.round((sx-x)/15))%36+36)%36;spin()});
+$('play').onclick=()=>{if(running)return stop();let n=36;$('play').textContent='暂停';running=setInterval(()=>{step(1);if(--n<=0)stop()},139)};
+$('turn').oninput=()=>{stop();spin()};window.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();stop();step(e.key==='ArrowLeft'?-1:1)}};
+const cameras={Poster:'左前',Tail:'右后',Profile:'侧面',Front:'正面',Rear:'尾部',Low:'左前低角度',SideRear:'右后低角度',Roof:'俯视',High:'斜俯视',RearLine:'后窗',Wing:'尾翼',MirrorLead:'后视镜',Duct:'车门风道',NoseProfile:'车头侧面',OpticsHigh:'灯罩',LidAbove:'翻灯盖'};
+for(let [id,label] of Object.entries(cameras))$('stripeView').add(new Option(label,id));
+function stripe(i){which=i;$('stripe').src=basepath+'b'+which+'-'+$('stripeView').value+'.webp';for(let j=1;j<=2;j++)$('sw'+j).classList.toggle('active',i===j)}
+$('stripeView').onchange=()=>stripe(which);$('sw1').onclick=()=>stripe(1);$('sw2').onclick=()=>stripe(2);
+$('data').innerHTML='<table><tr><th>机位</th><th>上版均值</th><th>本版均值</th><th>上版最大</th><th>本版最大</th></tr>'+Object.keys(names).map(k=>'<tr><td>'+names[k]+(k==='Roof'?'上缘':'')+'</td>'+['mean','peak'].map(f=>'<td>'+readings.at[k][f].toFixed(2)+'</td><td>'+readings.now[k][f].toFixed(2)+'</td>').join('')+'</tr>').join('')+'</table>';
+const album=[["Poster", "整车 · 左前"], ["Tail", "整车 · 右后"], ["Front", "正面"], ["Rear", "尾部"], ["Profile", "正侧"], ["Driver", "驾驶侧"], ["Roof", "车顶"], ["High", "高位斜俯视"], ["Low", "低机位左前"], ["SideRear", "低机位右后"], ["NoseProfile", "前鼻侧面"], ["IntakeFace", "前部进气口"], ["LidAbove", "翻灯盖"], ["OpticsPlan", "固定灯组俯视"], ["Glass", "透明灯罩与灯腔"], ["MirrorLead", "后视镜壳体"], ["MirrorReturn", "后视镜反面"], ["Duct", "车门风道"], ["Rim", "轮圈及制动器"], ["Arch", "轮眉"], ["Bumper", "后保险杠"], ["Signal", "尾灯"], ["Wing", "尾翼"], ["RearLine", "后舱盖"], ["Motor", "后窗下的发动机"], ["Workshop", "检修场景"], ["Cabin", "座舱"], ["Buckets", "座椅与安全带"], ["Shift", "换挡机构"], ["Momo", "方向盘"], ["V8", "打开后盖的动力舱"], ["Chassis", "后车架"], ["Strada", "日光"], ["Sera", "黄昏"]];
+const gallery=$('gallerySelect');
+for(const [k,caption]of album)gallery.add(new Option(caption,k));
+function galleryLoad(index){
+ const j=(index+album.length)%album.length;
+ gallery.selectedIndex=j;
+ const uri='../Views/'+album[j][0]+'.png';
+ $('photograph').src=uri;
+ $('photograph').alt=album[j][1];
+ $('openStill').href=uri;
+ $('indexCount').textContent=String(j+1).padStart(2,'0')+' / '+album.length;
+}
+gallery.onchange=()=>galleryLoad(gallery.selectedIndex);
+$('stillPrev').onclick=()=>galleryLoad(gallery.selectedIndex-1);
+$('stillNext').onclick=()=>galleryLoad(gallery.selectedIndex+1);
+galleryLoad(0);
+load();spin();stripe(1);
+</script></body></html>

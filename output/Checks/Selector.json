@@ -1,0 +1,10 @@
+{
+  "scope": "Rigid lever versus evaluated bevelled gate, samples at 120 Hz including six gear changes. Gap is a vertex-edge sample, not a tolerance certificate.",
+  "unique_poses": 188,
+  "samples": 3604,
+  "lever_faces": 49,
+  "intersecting_poses": 0,
+  "intersecting_samples": [],
+  "min_probed_gap_mm": 1.0616,
+  "closest_frame": 617.25
+}

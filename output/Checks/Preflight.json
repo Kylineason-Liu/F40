@@ -1,0 +1,118 @@
+{
+  "file": "F40_Nordschleife.blend",
+  "blender": "5.3.1",
+  "scope": "Numeric checks on selected samples in this film. Not a laser scan of the vehicle or a certified physics simulation.",
+  "contents": {
+    "standalone": true,
+    "missing": [],
+    "external": [],
+    "packed_images": 70,
+    "packed_sounds": 4,
+    "strips": [
+      [
+        "01-Motor",
+        1,
+        900
+      ],
+      [
+        "02-Trackside",
+        1,
+        900
+      ],
+      [
+        "03-Road-and-gearbox",
+        1,
+        900
+      ],
+      [
+        "04-Guitars",
+        1,
+        900
+      ]
+    ]
+  },
+  "timeline": {
+    "fps": 30,
+    "frames": [
+      1,
+      900
+    ],
+    "frame_size": [
+      1920,
+      1080
+    ],
+    "sectors": [
+      {
+        "name": "Caracciola-Karussell",
+        "start": 1,
+        "end": 244,
+        "distance_along_road_m": 197.677,
+        "speed_range_kph": [
+          76.74,
+          113.64
+        ],
+        "max_abs_bank_deg": 17.7,
+        "peak_rpm": 6249,
+        "shifts": 0
+      },
+      {
+        "name": "Brünnchen",
+        "start": 245,
+        "end": 553,
+        "distance_along_road_m": 331.157,
+        "speed_range_kph": [
+          95.9,
+          134.17
+        ],
+        "max_abs_bank_deg": 6.35,
+        "peak_rpm": 7017,
+        "shifts": 3
+      },
+      {
+        "name": "Pflanzgarten I",
+        "start": 554,
+        "end": 720,
+        "distance_along_road_m": 262.906,
+        "speed_range_kph": [
+          132.37,
+          186.91
+        ],
+        "max_abs_bank_deg": 4.13,
+        "peak_rpm": 7231,
+        "shifts": 2
+      },
+      {
+        "name": "Sprunghügel",
+        "start": 721,
+        "end": 900,
+        "distance_along_road_m": 290.135,
+        "speed_range_kph": [
+          166.1,
+          190.1
+        ],
+        "max_abs_bank_deg": 4.82,
+        "peak_rpm": 6678,
+        "shifts": 1
+      }
+    ]
+  },
+  "cuts": {
+    "cameras": 13,
+    "marker_and_transform_samples": 39
+  },
+  "driver": {
+    "minimum_sampled_trouser_to_wheel_rim_mm": 10.986
+  },
+  "vehicle": {
+    "low_body_grid_mm": [
+      42,
+      34
+    ],
+    "lower_envelope_samples": 3959,
+    "frames_checked": 900,
+    "min_ground_clearance_mm": 20.57,
+    "at_frame": 281,
+    "min_lower_body_distance_to_barrier_m": 2.566,
+    "minimum_tyre_centre_to_white_line_m": 0.171
+  }
+}

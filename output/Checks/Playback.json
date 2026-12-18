@@ -1,0 +1,146 @@
+{
+  "method": "Decoded timestamps and 320 × 180 frame statistics. RGB change is mean absolute difference, including camera cuts. Audio measured over the 30 second edit against Audio/Mix.wav.",
+  "files": [
+    {
+      "file": "output/F40_Nordschleife.mp4",
+      "bytes": 228951279,
+      "sha256": "ea676bfbd5aff3adf9d1dbf79a54cc7ec93eb01ba1d33a41724c3c4f1776e3c7",
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "picture": "h264",
+      "profile": "High",
+      "pixel_format": "yuv420p",
+      "transfer": "bt709",
+      "sound": "aac",
+      "duration_s": 30.0,
+      "pts": {
+        "count": 900,
+        "fps": 30,
+        "first_sec": 0.0,
+        "last_sec": 29.966667,
+        "timing_error_s": 3.3333333604446125e-07
+      },
+      "audio": {
+        "sample_rate": 48000,
+        "samples_per_channel": 1440000,
+        "decoder_end_padding": 768,
+        "correlation_to_mix": [
+          0.9996471348558801,
+          0.9997375040359618
+        ],
+        "identical_to_mix": false,
+        "peak_dBFS": -1.63,
+        "integrated_LUFS": -14.5,
+        "true_peak_dBTP": -1.6
+      },
+      "scan": {
+        "pre_fade_luma_mean": [
+          34.28,
+          97.809
+        ],
+        "dark_frames": [
+          900
+        ],
+        "near_duplicates": [],
+        "minimum_in_shot_rgb_change": 2.5246,
+        "strongest_in_shot_changes_frames": [
+          514,
+          515,
+          516,
+          509,
+          517,
+          510,
+          513
+        ],
+        "cut_frames": [
+          1,
+          40,
+          91,
+          142,
+          245,
+          348,
+          400,
+          477,
+          554,
+          631,
+          670,
+          721,
+          798
+        ]
+      }
+    },
+    {
+      "file": "output/F40_Nordschleife_ProRes.mov",
+      "bytes": 819002360,
+      "sha256": "6ebe953c3fdf9cc3e0bda4890036dbb669a9d51cfc9f8adf7a7ffd3af43317f3",
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "picture": "prores",
+      "profile": "HQ",
+      "pixel_format": "yuv422p10le",
+      "transfer": "bt709",
+      "sound": "pcm_s24le",
+      "duration_s": 30.0,
+      "pts": {
+        "count": 900,
+        "fps": 30,
+        "first_sec": 0.0,
+        "last_sec": 29.966667,
+        "timing_error_s": 3.3333333604446125e-07
+      },
+      "audio": {
+        "sample_rate": 48000,
+        "samples_per_channel": 1440000,
+        "decoder_end_padding": 0,
+        "correlation_to_mix": [
+          1.0,
+          1.0
+        ],
+        "identical_to_mix": true,
+        "peak_dBFS": -1.59,
+        "integrated_LUFS": -14.5,
+        "true_peak_dBTP": -1.6
+      },
+      "scan": {
+        "pre_fade_luma_mean": [
+          34.303,
+          97.829
+        ],
+        "dark_frames": [
+          900
+        ],
+        "near_duplicates": [],
+        "minimum_in_shot_rgb_change": 2.4659,
+        "strongest_in_shot_changes_frames": [
+          514,
+          515,
+          516,
+          509,
+          517,
+          510,
+          513
+        ],
+        "cut_frames": [
+          1,
+          40,
+          91,
+          142,
+          245,
+          348,
+          400,
+          477,
+          554,
+          631,
+          670,
+          721,
+          798
+        ]
+      }
+    }
+  ],
+  "max_difference_in_frame_mean_luma_between_encodes": 0.18838119506835938
+}

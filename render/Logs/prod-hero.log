@@ -1,0 +1,20 @@
+00:00.327  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lids/k5/coach.blend"
+Rendering 01   /   Rosso Corsa ['Poster', 'Tail']
+Cycles GPU
+00:30.081  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Poster.png'
+01:00.454  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Tail.png'
+Rendering 02   /   Officina ['Workshop', 'V8', 'Cabin']
+Cycles GPU
+01:35.800  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Workshop.png'
+02:27.357  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/V8.png'
+03:17.851  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Cabin.png'
+Rendering 03   /   Strada ['Strada']
+Cycles GPU
+03:43.765  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Strada.png'
+Rendering 04   /   Sera ['Sera']
+Cycles GPU
+04:08.801  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Sera.png'
+Done 7 views
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

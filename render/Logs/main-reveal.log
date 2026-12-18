@@ -1,0 +1,23 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.291  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lids/k5/coach.blend"
+Cycles CPU
+00:17.803  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal/LipTop.png'
+00:36.562  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal/LipFoot.png'
+00:53.636  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal/Lead.png'
+01:10.379  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal/Aft.png'
+Cycles CPU
+01:12.298  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe1/LipTop.png'
+01:13.661  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe1/LipFoot.png'
+01:14.733  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe1/Lead.png'
+01:15.977  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe1/Aft.png'
+Cycles CPU
+01:17.267  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe3/LipTop.png'
+01:18.546  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe3/LipFoot.png'
+01:19.854  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe3/Lead.png'
+01:21.235  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/reveal-stripe3/Aft.png'
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

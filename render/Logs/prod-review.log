@@ -1,0 +1,20 @@
+00:00.282  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/F40_Rosso_Corsa.blend"
+Rendering 01   /   Rosso Corsa ['Line', 'Side', 'Bow', 'Mirror', 'Front', 'Profile', 'Driver', 'Low', 'SideRear', 'Roof', 'Rear', 'High', 'Quarter']
+Cycles GPU
+00:11.134  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Line.png'
+00:22.406  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Side.png'
+00:32.733  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Bow.png'
+00:40.567  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Mirror.png'
+00:47.393  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Front.png'
+00:54.830  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Profile.png'
+01:01.480  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Driver.png'
+01:06.875  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Low.png'
+01:12.267  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/SideRear.png'
+01:22.223  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Roof.png'
+01:30.044  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Rear.png'
+01:39.383  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/High.png'
+01:48.777  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/Views/Quarter.png'
+Done 13 views
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

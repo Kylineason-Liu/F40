@@ -1,0 +1,21 @@
+{
+  "method": "Perpendicular road probe from wheel hub and either shoulder to evaluated asphalt and kerbs. Negative = unloaded tyre entering ground, in millimetres.",
+  "centre_gap_mm": [
+    -10.45,
+    -6.63
+  ],
+  "closest_probe_per_tyre_mm": [
+    -21.062,
+    -7.361
+  ],
+  "all_three_above_road": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "leg_intersection_frames": {
+    "ignition key": 0,
+    "cutoff tag": 0
+  }
+}

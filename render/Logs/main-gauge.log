@@ -1,0 +1,23 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.196  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lids/k5/coach.blend"
+SEC road   y   0 peak = 0.63 at x  982 reversals  0    p95 0.58
+SEC road   y 127 peak = 0.64 at x  987 reversals  0    p95 0.59
+SEC road   y 275 peak = 0.75 at x 1085 reversals  0    p95 0.65
+SEC road   y 400 peak = 0.86 at x 1085 reversals  0    p95 0.77
+SEC road   y 447 peak = 0.91 at x 1085 reversals  0    p95 0.83
+SEC road   y 540 peak = 0.69 at x 1280 reversals  1    p95 0.52
+SEC road   y 590 peak = 0.70 at x 1280 reversals  1    p95 0.48
+SEC road   y 645 peak = 0.70 at x 1280 reversals  1    p95 0.52
+SEC road   y 702 peak = 0.72 at x 1280 reversals  0    p95 0.57
+SEC road   y 750 peak = 0.74 at x 1280 reversals  1    p95 0.63
+SEC road   y 786 peak = 0.77 at x 1280 reversals  0    p95 0.72
+SEC road   y 817 peak = 0.83 at x  415 reversals  0    p95 0.82
+SEC road   y 845 peak = 0.99 at x  445 reversals  0    p95 0.94
+SEC road   y 870 peak = 0.92 at x  530 reversals  0    p95 0.82
+ALL road p95 0.6947834047942819 peak 0.9902614907410978
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

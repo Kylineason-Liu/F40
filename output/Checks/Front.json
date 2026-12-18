@@ -1,0 +1,896 @@
+{
+  "file": "F40_Stradale.blend",
+  "units": "mm, degrees",
+  "method": "Evaluated geometry. Top-view yaw is measured across the pressed optic at half height. Inlet sections are physical intersections at z = 220 mm. Navigation coordinates start at the splitter, +x aft, +y driver side, +z up.",
+  "lamps": {
+    "silver R": {
+      "centre_mm": [
+        270.579,
+        -607.4974,
+        409.4452
+      ],
+      "transverse_yaw_deg": 0.26,
+      "upward_pitch_deg": 0.48,
+      "visible_width_mm": 90.8,
+      "visible_height_mm": 78.6,
+      "edge_midpoints_mm": [
+        [
+          270.6115,
+          -562.0967,
+          409.4432
+        ],
+        [
+          271.0235,
+          -652.8958,
+          409.4432
+        ],
+        [
+          270.0113,
+          -607.5,
+          370.1485
+        ],
+        [
+          270.6698,
+          -607.497,
+          448.7458
+        ]
+      ],
+      "pressed_lens_to_cover_min_vertex_mm": 7.1478
+    },
+    "silver L": {
+      "centre_mm": [
+        270.579,
+        607.4974,
+        409.4452
+      ],
+      "transverse_yaw_deg": 0.26,
+      "upward_pitch_deg": 0.48,
+      "visible_width_mm": 90.8,
+      "visible_height_mm": 78.6,
+      "edge_midpoints_mm": [
+        [
+          270.6115,
+          562.0967,
+          409.4432
+        ],
+        [
+          271.0235,
+          652.8958,
+          409.4432
+        ],
+        [
+          270.0113,
+          607.5,
+          370.1485
+        ],
+        [
+          270.6698,
+          607.497,
+          448.7458
+        ]
+      ],
+      "pressed_lens_to_cover_min_vertex_mm": 7.1478
+    },
+    "amber R": {
+      "centre_mm": [
+        297.4739,
+        -730.6223,
+        405.6683
+      ],
+      "transverse_yaw_deg": 7.71,
+      "upward_pitch_deg": 0.169,
+      "visible_width_mm": 124.8,
+      "visible_height_mm": 51.6,
+      "edge_midpoints_mm": [
+        [
+          289.3574,
+          -668.752,
+          405.6675
+        ],
+        [
+          306.1004,
+          -792.4237,
+          405.6675
+        ],
+        [
+          297.1431,
+          -730.6671,
+          379.8692
+        ],
+        [
+          297.2949,
+          -730.6466,
+          431.469
+        ]
+      ],
+      "pressed_lens_to_cover_min_vertex_mm": 3.0253
+    },
+    "amber L": {
+      "centre_mm": [
+        297.4739,
+        730.6223,
+        405.6683
+      ],
+      "transverse_yaw_deg": 7.71,
+      "upward_pitch_deg": 0.169,
+      "visible_width_mm": 124.8,
+      "visible_height_mm": 51.6,
+      "edge_midpoints_mm": [
+        [
+          289.3574,
+          668.752,
+          405.6675
+        ],
+        [
+          306.1004,
+          792.4237,
+          405.6675
+        ],
+        [
+          297.1431,
+          730.6671,
+          379.8692
+        ],
+        [
+          297.2949,
+          730.6466,
+          431.469
+        ]
+      ],
+      "pressed_lens_to_cover_min_vertex_mm": 3.0253
+    }
+  },
+  "returns": {
+    "radiator": {
+      "rings": 33,
+      "perimeter_points": 256,
+      "join_max_mm": 0.000238,
+      "mouth_at_220_mm": [
+        [
+          52.604,
+          472.0,
+          220.0
+        ],
+        [
+          52.604,
+          -472.0,
+          220.0
+        ]
+      ],
+      "throat_at_220_mm": [
+        [
+          67.844,
+          456.135,
+          220.0
+        ],
+        [
+          67.844,
+          -456.135,
+          220.0
+        ]
+      ],
+      "seam_angle_deg_p50_p95_max": [
+        0.0019,
+        0.00849,
+        0.01614
+      ]
+    },
+    "brake L": {
+      "rings": 33,
+      "perimeter_points": 225,
+      "join_max_mm": 0.000252,
+      "mouth_at_220_mm": [
+        [
+          64.093,
+          532.7,
+          220.0
+        ],
+        [
+          180.799,
+          762.315,
+          220.0
+        ]
+      ],
+      "throat_at_220_mm": [
+        [
+          144.071,
+          597.985,
+          220.0
+        ],
+        [
+          179.701,
+          755.64,
+          220.0
+        ]
+      ],
+      "seam_angle_deg_p50_p95_max": [
+        0.00245,
+        0.00649,
+        0.02569
+      ],
+      "inner_slices": [
+        {
+          "z_mm": 182,
+          "width_mm": 65.7,
+          "longitudinal_change_mm": 87.895,
+          "forward_progress": true,
+          "largest_change_deg": 2.686,
+          "minimum_change_deg": 1.577
+        },
+        {
+          "z_mm": 186,
+          "width_mm": 65.704,
+          "longitudinal_change_mm": 87.013,
+          "forward_progress": true,
+          "largest_change_deg": 2.677,
+          "minimum_change_deg": 1.595
+        },
+        {
+          "z_mm": 190,
+          "width_mm": 65.7,
+          "longitudinal_change_mm": 86.109,
+          "forward_progress": true,
+          "largest_change_deg": 2.668,
+          "minimum_change_deg": 1.613
+        },
+        {
+          "z_mm": 194,
+          "width_mm": 65.688,
+          "longitudinal_change_mm": 85.199,
+          "forward_progress": true,
+          "largest_change_deg": 2.661,
+          "minimum_change_deg": 1.632
+        },
+        {
+          "z_mm": 198,
+          "width_mm": 65.664,
+          "longitudinal_change_mm": 84.298,
+          "forward_progress": true,
+          "largest_change_deg": 2.66,
+          "minimum_change_deg": 1.617
+        },
+        {
+          "z_mm": 202,
+          "width_mm": 65.629,
+          "longitudinal_change_mm": 83.419,
+          "forward_progress": true,
+          "largest_change_deg": 2.655,
+          "minimum_change_deg": 1.599
+        },
+        {
+          "z_mm": 206,
+          "width_mm": 65.579,
+          "longitudinal_change_mm": 82.576,
+          "forward_progress": true,
+          "largest_change_deg": 2.659,
+          "minimum_change_deg": 1.581
+        },
+        {
+          "z_mm": 210,
+          "width_mm": 65.515,
+          "longitudinal_change_mm": 81.774,
+          "forward_progress": true,
+          "largest_change_deg": 2.659,
+          "minimum_change_deg": 1.566
+        },
+        {
+          "z_mm": 214,
+          "width_mm": 65.436,
+          "longitudinal_change_mm": 81.017,
+          "forward_progress": true,
+          "largest_change_deg": 2.66,
+          "minimum_change_deg": 1.551
+        },
+        {
+          "z_mm": 218,
+          "width_mm": 65.34,
+          "longitudinal_change_mm": 80.308,
+          "forward_progress": true,
+          "largest_change_deg": 2.661,
+          "minimum_change_deg": 1.532
+        },
+        {
+          "z_mm": 222,
+          "width_mm": 65.226,
+          "longitudinal_change_mm": 79.653,
+          "forward_progress": true,
+          "largest_change_deg": 2.667,
+          "minimum_change_deg": 1.518
+        },
+        {
+          "z_mm": 226,
+          "width_mm": 65.097,
+          "longitudinal_change_mm": 79.047,
+          "forward_progress": true,
+          "largest_change_deg": 2.671,
+          "minimum_change_deg": 1.502
+        },
+        {
+          "z_mm": 230,
+          "width_mm": 64.951,
+          "longitudinal_change_mm": 78.495,
+          "forward_progress": true,
+          "largest_change_deg": 2.676,
+          "minimum_change_deg": 1.49
+        },
+        {
+          "z_mm": 234,
+          "width_mm": 64.788,
+          "longitudinal_change_mm": 78.006,
+          "forward_progress": true,
+          "largest_change_deg": 2.686,
+          "minimum_change_deg": 1.48
+        },
+        {
+          "z_mm": 238,
+          "width_mm": 64.61,
+          "longitudinal_change_mm": 77.593,
+          "forward_progress": true,
+          "largest_change_deg": 2.692,
+          "minimum_change_deg": 1.472
+        },
+        {
+          "z_mm": 242,
+          "width_mm": 64.417,
+          "longitudinal_change_mm": 77.267,
+          "forward_progress": true,
+          "largest_change_deg": 2.699,
+          "minimum_change_deg": 1.462
+        },
+        {
+          "z_mm": 246,
+          "width_mm": 64.211,
+          "longitudinal_change_mm": 77.04,
+          "forward_progress": true,
+          "largest_change_deg": 2.706,
+          "minimum_change_deg": 1.455
+        },
+        {
+          "z_mm": 250,
+          "width_mm": 63.99,
+          "longitudinal_change_mm": 76.935,
+          "forward_progress": true,
+          "largest_change_deg": 2.708,
+          "minimum_change_deg": 1.458
+        },
+        {
+          "z_mm": 254,
+          "width_mm": 63.76,
+          "longitudinal_change_mm": 76.954,
+          "forward_progress": true,
+          "largest_change_deg": 2.724,
+          "minimum_change_deg": 1.46
+        },
+        {
+          "z_mm": 258,
+          "width_mm": 63.52,
+          "longitudinal_change_mm": 77.087,
+          "forward_progress": true,
+          "largest_change_deg": 2.729,
+          "minimum_change_deg": 1.462
+        },
+        {
+          "z_mm": 262,
+          "width_mm": 63.273,
+          "longitudinal_change_mm": 77.277,
+          "forward_progress": true,
+          "largest_change_deg": 2.74,
+          "minimum_change_deg": 1.466
+        }
+      ],
+      "inner_return_width_mm": 65.285,
+      "inner_profile_xy_mm": [
+        [
+          64.0927,
+          532.7
+        ],
+        [
+          64.7381,
+          535.2632
+        ],
+        [
+          65.4638,
+          537.8524
+        ],
+        [
+          66.2714,
+          540.4614
+        ],
+        [
+          67.1629,
+          543.0839
+        ],
+        [
+          68.1419,
+          545.7136
+        ],
+        [
+          69.2121,
+          548.3442
+        ],
+        [
+          70.3779,
+          550.9693
+        ],
+        [
+          71.6446,
+          553.5826
+        ],
+        [
+          73.0169,
+          556.1778
+        ],
+        [
+          74.5011,
+          558.7487
+        ],
+        [
+          76.1025,
+          561.289
+        ],
+        [
+          77.8271,
+          563.7927
+        ],
+        [
+          79.6806,
+          566.2537
+        ],
+        [
+          81.6686,
+          568.6661
+        ],
+        [
+          83.7963,
+          571.024
+        ],
+        [
+          86.069,
+          573.3219
+        ],
+        [
+          88.491,
+          575.5541
+        ],
+        [
+          91.0666,
+          577.7153
+        ],
+        [
+          93.7992,
+          579.8003
+        ],
+        [
+          96.6919,
+          581.804
+        ],
+        [
+          99.747,
+          583.7217
+        ],
+        [
+          102.9664,
+          585.5488
+        ],
+        [
+          106.351,
+          587.2807
+        ],
+        [
+          109.9012,
+          588.9134
+        ],
+        [
+          113.6169,
+          590.443
+        ],
+        [
+          117.4968,
+          591.8657
+        ],
+        [
+          121.5391,
+          593.1781
+        ],
+        [
+          125.7414,
+          594.3771
+        ],
+        [
+          130.1003,
+          595.4597
+        ],
+        [
+          134.6116,
+          596.4234
+        ],
+        [
+          139.2703,
+          597.2659
+        ],
+        [
+          144.0706,
+          597.9851
+        ]
+      ],
+      "increasing_y": true,
+      "increasing_x": true
+    },
+    "brake R": {
+      "rings": 33,
+      "perimeter_points": 225,
+      "join_max_mm": 0.000252,
+      "mouth_at_220_mm": [
+        [
+          64.093,
+          -532.7,
+          220.0
+        ],
+        [
+          180.799,
+          -762.315,
+          220.0
+        ]
+      ],
+      "throat_at_220_mm": [
+        [
+          144.071,
+          -597.985,
+          220.0
+        ],
+        [
+          179.701,
+          -755.64,
+          220.0
+        ]
+      ],
+      "seam_angle_deg_p50_p95_max": [
+        0.00271,
+        0.00678,
+        0.01264
+      ],
+      "inner_slices": [
+        {
+          "z_mm": 182,
+          "width_mm": 65.7,
+          "longitudinal_change_mm": 87.895,
+          "forward_progress": true,
+          "largest_change_deg": 2.686,
+          "minimum_change_deg": 1.577
+        },
+        {
+          "z_mm": 186,
+          "width_mm": 65.704,
+          "longitudinal_change_mm": 87.013,
+          "forward_progress": true,
+          "largest_change_deg": 2.677,
+          "minimum_change_deg": 1.595
+        },
+        {
+          "z_mm": 190,
+          "width_mm": 65.7,
+          "longitudinal_change_mm": 86.109,
+          "forward_progress": true,
+          "largest_change_deg": 2.668,
+          "minimum_change_deg": 1.613
+        },
+        {
+          "z_mm": 194,
+          "width_mm": 65.688,
+          "longitudinal_change_mm": 85.199,
+          "forward_progress": true,
+          "largest_change_deg": 2.661,
+          "minimum_change_deg": 1.632
+        },
+        {
+          "z_mm": 198,
+          "width_mm": 65.664,
+          "longitudinal_change_mm": 84.298,
+          "forward_progress": true,
+          "largest_change_deg": 2.66,
+          "minimum_change_deg": 1.617
+        },
+        {
+          "z_mm": 202,
+          "width_mm": 65.629,
+          "longitudinal_change_mm": 83.419,
+          "forward_progress": true,
+          "largest_change_deg": 2.655,
+          "minimum_change_deg": 1.599
+        },
+        {
+          "z_mm": 206,
+          "width_mm": 65.579,
+          "longitudinal_change_mm": 82.576,
+          "forward_progress": true,
+          "largest_change_deg": 2.659,
+          "minimum_change_deg": 1.581
+        },
+        {
+          "z_mm": 210,
+          "width_mm": 65.515,
+          "longitudinal_change_mm": 81.774,
+          "forward_progress": true,
+          "largest_change_deg": 2.659,
+          "minimum_change_deg": 1.566
+        },
+        {
+          "z_mm": 214,
+          "width_mm": 65.436,
+          "longitudinal_change_mm": 81.017,
+          "forward_progress": true,
+          "largest_change_deg": 2.66,
+          "minimum_change_deg": 1.551
+        },
+        {
+          "z_mm": 218,
+          "width_mm": 65.34,
+          "longitudinal_change_mm": 80.308,
+          "forward_progress": true,
+          "largest_change_deg": 2.661,
+          "minimum_change_deg": 1.532
+        },
+        {
+          "z_mm": 222,
+          "width_mm": 65.226,
+          "longitudinal_change_mm": 79.653,
+          "forward_progress": true,
+          "largest_change_deg": 2.667,
+          "minimum_change_deg": 1.518
+        },
+        {
+          "z_mm": 226,
+          "width_mm": 65.097,
+          "longitudinal_change_mm": 79.047,
+          "forward_progress": true,
+          "largest_change_deg": 2.671,
+          "minimum_change_deg": 1.502
+        },
+        {
+          "z_mm": 230,
+          "width_mm": 64.951,
+          "longitudinal_change_mm": 78.495,
+          "forward_progress": true,
+          "largest_change_deg": 2.676,
+          "minimum_change_deg": 1.49
+        },
+        {
+          "z_mm": 234,
+          "width_mm": 64.788,
+          "longitudinal_change_mm": 78.006,
+          "forward_progress": true,
+          "largest_change_deg": 2.686,
+          "minimum_change_deg": 1.48
+        },
+        {
+          "z_mm": 238,
+          "width_mm": 64.61,
+          "longitudinal_change_mm": 77.593,
+          "forward_progress": true,
+          "largest_change_deg": 2.692,
+          "minimum_change_deg": 1.472
+        },
+        {
+          "z_mm": 242,
+          "width_mm": 64.417,
+          "longitudinal_change_mm": 77.267,
+          "forward_progress": true,
+          "largest_change_deg": 2.699,
+          "minimum_change_deg": 1.462
+        },
+        {
+          "z_mm": 246,
+          "width_mm": 64.211,
+          "longitudinal_change_mm": 77.04,
+          "forward_progress": true,
+          "largest_change_deg": 2.706,
+          "minimum_change_deg": 1.455
+        },
+        {
+          "z_mm": 250,
+          "width_mm": 63.99,
+          "longitudinal_change_mm": 76.935,
+          "forward_progress": true,
+          "largest_change_deg": 2.708,
+          "minimum_change_deg": 1.458
+        },
+        {
+          "z_mm": 254,
+          "width_mm": 63.76,
+          "longitudinal_change_mm": 76.954,
+          "forward_progress": true,
+          "largest_change_deg": 2.724,
+          "minimum_change_deg": 1.46
+        },
+        {
+          "z_mm": 258,
+          "width_mm": 63.52,
+          "longitudinal_change_mm": 77.087,
+          "forward_progress": true,
+          "largest_change_deg": 2.729,
+          "minimum_change_deg": 1.462
+        },
+        {
+          "z_mm": 262,
+          "width_mm": 63.273,
+          "longitudinal_change_mm": 77.277,
+          "forward_progress": true,
+          "largest_change_deg": 2.74,
+          "minimum_change_deg": 1.466
+        }
+      ],
+      "inner_return_width_mm": 65.285,
+      "inner_profile_xy_mm": [
+        [
+          64.0927,
+          532.7
+        ],
+        [
+          64.7381,
+          535.2632
+        ],
+        [
+          65.4638,
+          537.8524
+        ],
+        [
+          66.2714,
+          540.4614
+        ],
+        [
+          67.1629,
+          543.0839
+        ],
+        [
+          68.1419,
+          545.7136
+        ],
+        [
+          69.2121,
+          548.3442
+        ],
+        [
+          70.3779,
+          550.9693
+        ],
+        [
+          71.6446,
+          553.5826
+        ],
+        [
+          73.0169,
+          556.1778
+        ],
+        [
+          74.5011,
+          558.7487
+        ],
+        [
+          76.1025,
+          561.289
+        ],
+        [
+          77.8271,
+          563.7927
+        ],
+        [
+          79.6806,
+          566.2537
+        ],
+        [
+          81.6686,
+          568.6661
+        ],
+        [
+          83.7963,
+          571.024
+        ],
+        [
+          86.069,
+          573.3219
+        ],
+        [
+          88.491,
+          575.5541
+        ],
+        [
+          91.0666,
+          577.7153
+        ],
+        [
+          93.7992,
+          579.8003
+        ],
+        [
+          96.6919,
+          581.804
+        ],
+        [
+          99.747,
+          583.7217
+        ],
+        [
+          102.9664,
+          585.5488
+        ],
+        [
+          106.351,
+          587.2807
+        ],
+        [
+          109.9012,
+          588.9134
+        ],
+        [
+          113.6169,
+          590.443
+        ],
+        [
+          117.4968,
+          591.8657
+        ],
+        [
+          121.5391,
+          593.1781
+        ],
+        [
+          125.7414,
+          594.3771
+        ],
+        [
+          130.1003,
+          595.4597
+        ],
+        [
+          134.6116,
+          596.4234
+        ],
+        [
+          139.2703,
+          597.2659
+        ],
+        [
+          144.0706,
+          597.9851
+        ]
+      ],
+      "increasing_y": true,
+      "increasing_x": true
+    }
+  },
+  "mirror_max_mm": {
+    "silver": 0.0,
+    "amber": 0.0,
+    "brake": 0.0
+  },
+  "central_screen_median_x_mm": 55.345,
+  "central_screen_behind_apron_at_z_300_mm": 21.655,
+  "post_x_at_y_490_mm": {
+    "130": 41.028,
+    "140": 40.851,
+    "150": 41.034,
+    "160": 41.854,
+    "170": 43.505,
+    "180": 45.812,
+    "190": 48.402,
+    "200": 51.02,
+    "210": 53.451,
+    "220": 55.573,
+    "230": 57.363,
+    "240": 58.718,
+    "250": 59.456,
+    "260": 59.449,
+    "270": 59.337,
+    "280": 60.326,
+    "290": 63.122,
+    "300": 66.528,
+    "310": 69.247
+  },
+  "checks": {
+    "bilateral": true,
+    "mouth_corners_registered": true,
+    "no_inboard_reversal": true,
+    "seam_normals_aligned": true,
+    "lenses_below_glazing": true
+  }
+}

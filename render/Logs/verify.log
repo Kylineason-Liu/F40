@@ -1,0 +1,23 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/jonas/blender-dev-deps/build_darwin/deps_arm64/build/usd/src/external_usd/pxr/base/arch/assumptions.cpp
+     Line: 140
+00:00.278  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/F40_Rosso_Corsa.blend"
+Report /Users/apple/blender_projects/F40/Atelier/work/lidrelease/Checks/dimensions.json
+Dimensions in mm {'length': 4358.001, 'body_width': 1970.012, 'height': 1124.0, 'width_including_mirrors': 2078.31, 'wheelbase': 2450.0, 'track_front': 1594.0, 'track_rear': 1606.0, 'overhang_front': 1048.0, 'overhang_rear': 860.0}
+Non-contact group tests 30 intersections []
+Measured Counter({'polygons': 2122825, 'vertices': 1880077, 'objects': 3386}) in 4 scenes
+Design sections, peak and p95 (degrees) 0.9903 0.6948
+Summary {'valid_meshes': True, 'four_scenes': True, 'local_assets': True, 'dimensions_match_to_mm': True, 'source_hidden': True, 'feature_counts': True, 'selected_pairs_separate': True, 'skins_unfolded': True, 'analytic_edges_match': True}
+hit_height_error_mm {'count': 4745, 'peak': 0.0647, 'p95': 0.0325, 'mean': 0.0113}
+turn_deg {'count': 4543, 'peak': 1.1596, 'p95': 0.7095, 'mean': 0.2719}
+mirror_difference_mm {'count': 2269, 'peak': 0.0002, 'p95': 0.0001, 'mean': 0.0}
+Largest turns [(1.1596, 870, 1280), (1.1596, -870, 1280), (1.1103, -845, 450), (1.1098, 845, 450), (1.0256, 817, 1280), (1.0256, -817, 1280)]
+Evaluated F40_Rosso_Corsa.blend 67025 hits
+longitudinal {'count': 64577, 'mean_deg': 0.23731, 'p50_deg': 0.13301, 'p95_deg': 0.71945, 'p99_deg': 0.9921, 'peak_deg': 1.42444, 'peak_location_mm': [1140, -415], 'over_2deg': 0, 'over_5deg': 0}
+transverse {'count': 64389, 'mean_deg': 0.80048, 'p50_deg': 0.09294, 'p95_deg': 5.55111, 'p99_deg': 14.28302, 'peak_deg': 19.9248, 'peak_location_mm': [435, 490], 'over_2deg': 5417, 'over_5deg': 3460}
+Headlamps /Users/apple/blender_projects/F40/Atelier/work/lidrelease/Checks/headlamps.json {'source': 'F40_Rosso_Corsa.blend', 'configuration': 'closed', 'method': 'Design corners are nominal intersections, before corner rounding. Gap is sampled on side walls in orthographic plan. Clearance samples panel vertices against the entire recess, not continuous-motion clearance. See dimensions.json for triangle intersections.', 'definition': 'x is aft from the nose. y is absolute distance from vehicle centre. Model geometry in millimetres, not factory measurements.', 'nominal_gap_corners_xy_mm': {'front_inboard': (391.2, 544.2), 'front_outboard': (438.0, 830.9), 'rear_outboard': (668.9, 849.6), 'rear_inboard': (658.3, 546.8)}, 'inner_x_mm': 267.1, 'outer_x_mm': 230.9, 'outer_inner_x_ratio': 0.86447, 'max_mirror_residual_mm': 0.0, 'components': {'left': {'panel': 'Retractable cover', 'recess': 'Lamp door • recessed frame', 'vertices': 14864, 'faces': 24564, 'rim_samples': 344, 'euler_characteristic': 2, 'non_manifold_edges': 0, 'orientation_errors': 0, 'outward': True, 'matched_hood_edges': 344, 'max_join_residual_mm': 0.000136, 'max_ring_residual_mm': 8.8e-05, 'wall_gap_plan_mm': {'min': 3.05317, 'median': 4.00868, 'max': 4.63996}, 'min_vertex_to_recess_mm': 3.03592, 'passed': True}, 'right': {'panel': 'Retractable cover.001', 'recess': 'Lamp door • recessed frame.001', 'vertices': 14864, 'faces': 24564, 'rim_samples': 344, 'euler_characteristic': 2, 'non_manifold_edges': 0, 'orientation_errors': 0, 'outward': True, 'matched_hood_edges': 344, 'max_join_residual_mm': 0.000136, 'max_ring_residual_mm': 8.8e-05, 'wall_gap_plan_mm': {'min': 3.05317, 'median': 4.00868, 'max': 4.63996}, 'min_vertex_to_recess_mm': 3.03593, 'passed': True}}, 'passed': True}
+Saved model data road entries 3289
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

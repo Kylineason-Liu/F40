@@ -1,0 +1,73 @@
+{
+  "source": "F40_Stradale.blend",
+  "configuration": "closed",
+  "method": "Design corners are nominal intersections, before corner rounding. Gap is sampled on side walls in orthographic plan. Clearance samples panel vertices against the entire recess, not continuous-motion clearance. See dimensions.json for triangle intersections.",
+  "definition": "x is aft from the nose. y is absolute distance from vehicle centre. Model geometry in millimetres, not factory measurements.",
+  "nominal_gap_corners_xy_mm": {
+    "front_inboard": [
+      391.2,
+      544.2
+    ],
+    "front_outboard": [
+      438.0,
+      830.9
+    ],
+    "rear_outboard": [
+      668.9,
+      849.6
+    ],
+    "rear_inboard": [
+      658.3,
+      546.8
+    ]
+  },
+  "inner_x_mm": 267.1,
+  "outer_x_mm": 230.9,
+  "outer_inner_x_ratio": 0.86447,
+  "max_mirror_residual_mm": 0.0,
+  "components": {
+    "left": {
+      "panel": "Retractable cover",
+      "recess": "Lamp door • recessed frame",
+      "vertices": 14864,
+      "faces": 24564,
+      "rim_samples": 344,
+      "euler_characteristic": 2,
+      "non_manifold_edges": 0,
+      "orientation_errors": 0,
+      "outward": true,
+      "matched_hood_edges": 344,
+      "max_join_residual_mm": 0.000136,
+      "max_ring_residual_mm": 8.8e-05,
+      "wall_gap_plan_mm": {
+        "min": 3.05317,
+        "median": 4.00868,
+        "max": 4.63996
+      },
+      "min_vertex_to_recess_mm": 3.03592,
+      "passed": true
+    },
+    "right": {
+      "panel": "Retractable cover.001",
+      "recess": "Lamp door • recessed frame.001",
+      "vertices": 14864,
+      "faces": 24564,
+      "rim_samples": 344,
+      "euler_characteristic": 2,
+      "non_manifold_edges": 0,
+      "orientation_errors": 0,
+      "outward": true,
+      "matched_hood_edges": 344,
+      "max_join_residual_mm": 0.000136,
+      "max_ring_residual_mm": 8.8e-05,
+      "wall_gap_plan_mm": {
+        "min": 3.05317,
+        "median": 4.00868,
+        "max": 4.63996
+      },
+      "min_vertex_to_recess_mm": 3.03593,
+      "passed": true
+    }
+  },
+  "passed": true
+}

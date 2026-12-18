@@ -1,0 +1,76 @@
+{
+  "scope": "Two articulated bone chains fitted to a fixed seated pose. Patella and fabric creases round the joint. Fabric-to-cushion contact is intentional. Boot position is posed, pedals do not animate. Sweeps test the two continuous main cloth meshes, not seam threads.",
+  "lower_body": {
+    "Left": {
+      "hip": [
+        80.0,
+        454.0,
+        -132.0
+      ],
+      "knee": [
+        493.527,
+        460.0,
+        -29.845
+      ],
+      "ankle": [
+        793.0,
+        431.0,
+        -222.0
+      ],
+      "hip_to_knee_mm": 426.0,
+      "knee_to_ankle_mm": 357.0,
+      "included_angle_deg": 133.163,
+      "straight_axis_residual_mm": 6.23498720201505e-14,
+      "rim_clearance_mm": 14.659
+    },
+    "Right": {
+      "hip": [
+        80.0,
+        280.0,
+        -132.0
+      ],
+      "knee": [
+        494.239,
+        291.0,
+        -33.203
+      ],
+      "ankle": [
+        791.0,
+        224.0,
+        -220.0
+      ],
+      "hip_to_knee_mm": 426.0,
+      "knee_to_ankle_mm": 357.0,
+      "included_angle_deg": 133.009,
+      "straight_axis_residual_mm": 6.591696189872022e-14,
+      "rim_clearance_mm": 11.0
+    }
+  },
+  "rigid_surface_hits": {},
+  "seat_contact": {
+    "Pilot | Suit • side pockets / binding": 72,
+    "Pilot | Suit • side pockets / fabric": 166,
+    "Pilot | Suit • side pockets.001 / fabric": 164,
+    "Pilot | Suit • side pockets.001 / binding": 78
+  },
+  "motion": {
+    "samples": 3597,
+    "comparisons": 86328,
+    "narrow_phase": 14951,
+    "objects": [
+      "Car • Steering wheel",
+      "Car • Gear lever",
+      "Car • Key ring",
+      "Car • Safety tag",
+      "Pilot | L • Glove",
+      "Pilot | Suit • sleeves",
+      "Pilot | Suit • sleeves.001",
+      "Pilot | Glove • gauntlet",
+      "Pilot | R • Glove",
+      "Pilot | Suit • sleeves.002",
+      "Pilot | Suit • sleeves.003",
+      "Pilot | Glove • gauntlet.001"
+    ],
+    "intersections": {}
+  }
+}

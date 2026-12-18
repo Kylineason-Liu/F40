@@ -1,0 +1,13 @@
+00:00.332  blend            | Read blend: "/Users/apple/blender_projects/F40/Atelier/work/lidrelease/F40_Rosso_Corsa.blend"
+Rendering 01   /   Rosso Corsa ['Bow', 'Beam', 'Side', 'Line', 'In', 'Far']
+Cycles GPU
+00:02.626  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/stripes-1/Bow.png'
+00:03.328  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/stripes-1/Beam.png'
+00:04.063  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/stripes-1/Side.png'
+00:04.783  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/stripes-1/Line.png'
+00:05.509  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/stripes-1/In.png'
+00:06.291  render           | Saved: '/Users/apple/blender_projects/F40/Atelier/work/lidrelease/stripes-1/Far.png'
+Done 6 views
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
